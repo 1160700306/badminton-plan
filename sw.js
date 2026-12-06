@@ -1,9 +1,9 @@
-const CACHE = 'badminton-plan-v8';
+const CACHE = 'badminton-plan-v10';
 const ASSETS = [
   './',
   './index.html',
-  './styles.css?v=8',
-  './app.js?v=8',
+  './styles.css?v=10',
+  './app.js?v=10',
   './data/plan.json',
   './data/content.json',
   './manifest.webmanifest',
