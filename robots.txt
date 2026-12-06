@@ -1,2 +1,2 @@
 User-agent: *
-Disallow: /禁止收录
+Disallow: /
