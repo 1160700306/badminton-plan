@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>羽毛球 12 个月计划</title>
+<meta name="description" content="手机优先的羽毛球 12 个月训练计划，每天任务与 B 站视频直达。">
+<meta name="theme-color" content="#0d1117">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="羽毛球计划">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">🏸</span><span>羽毛球计划</span></div>
+    <div class="top-date" id="topDate">加载中…</div>
+  </header>
+
+  <main id="main">
+    <section id="view-today" class="view">
+      <div id="todayContent" class="skeleton">正在加载计划…</div>
+    </section>
+
+    <section id="view-month" class="view hidden">
+      <div class="month-head">
+        <div>
+          <h2 id="monthTitle">月计划</h2>
+          <p id="monthRange" class="muted"></p>
+        </div>
+        <div class="month-progress" id="monthProgress"></div>
+      </div>
+      <div class="chips-scroll" id="monthChips"></div>
+      <div class="calendar-card">
+        <div class="calendar-weekdays">
+          <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+        </div>
+        <div class="calendar-grid" id="calendarGrid"></div>
+        <div class="calendar-legend">
+          <span><i class="dot court"></i>场地</span>
+          <span><i class="dot video"></i>视频</span>
+          <span><i class="dot recover"></i>恢复</span>
+          <span><i class="dot done"></i>已完成</span>
+        </div>
+      </div>
+      <div id="dayDetail"></div>
+      <div id="monthWeeks"></div>
+    </section>
+
+    <section id="view-videos" class="view hidden">
+      <h2>全部视频</h2>
+      <p class="muted" id="videoCount"></p>
+      <input type="search" id="videoSearch" class="search" placeholder="搜索视频标题 / 教练 / BVID…">
+      <div class="chips-scroll" id="coachChips"></div>
+      <div id="videoList"></div>
+    </section>
+
+    <section id="view-more" class="view hidden">
+      <h2>更多</h2>
+      <div class="card" id="progressCard"></div>
+      <div class="card">
+        <h3>安装到手机</h3>
+        <p class="muted">安装后可以像 App 一样打开，并缓存整个计划，断网也能看。</p>
+        <button class="btn primary" id="installBtn">安装到手机</button>
+        <div id="installHint" class="hint"></div>
+      </div>
+      <div class="card">
+        <h3>离线与数据</h3>
+        <p class="muted" id="offlineStatus">检查中…</p>
+        <p class="muted">完成进度只保存在本机浏览器，不会上传。</p>
+        <button class="btn danger" id="resetBtn">清空完成进度</button>
+      </div>
+      <div class="card">
+        <h3>使用说明</h3>
+        <ol class="help">
+          <li>每天打开「今天」，按任务执行；完成后点「标记完成」。</li>
+          <li>点视频按钮直接跳转 B 站；手机上会优先打开 B 站 App。</li>
+          <li>「月计划」可以看整月日历和任意一天的任务。</li>
+          <li>「全部视频」可按教练筛选，适合复习单项。</li>
+          <li>建议把本页添加到主屏幕，并至少打开一次让离线缓存生效。</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>关于</h3>
+        <p class="muted">数据来自你的 12 个月羽毛球计划（2026-12-07 – 2027-12-06）。共 365 天。</p>
+        <p class="muted" id="appVersion"></p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar" id="tabbar">
+    <button class="tab active" data-view="today"><span>🏸</span><b>今天</b></button>
+    <button class="tab" data-view="month"><span>📅</span><b>月计划</b></button>
+    <button class="tab" data-view="videos"><span>🎬</span><b>视频</b></button>
+    <button class="tab" data-view="more"><span>⚙️</span><b>更多</b></button>
+  </nav>
+  <div id="toast" class="toast hidden"></div>
+</div>
+<script src="app.js?v=2"></script>
+</body>
+</html>
