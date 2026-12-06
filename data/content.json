@@ -1,0 +1,3097 @@
+{
+ "techniques": [
+  {
+   "id": "grip",
+   "name": "握拍与发力",
+   "icon": "✋",
+   "tagline": "所有技术的底层操作系统",
+   "goal": "建立“松—紧—松”的握拍与鞭打发力链条，让力量从地面传到拍面。",
+   "keyPoints": [
+    "正手握拍像握手：虎口对窄边，手指自然包住拍柄",
+    "反手握拍：拇指顶宽面，其余手指自然握住",
+    "握拍平时要松，击球瞬间才抓紧",
+    "发力顺序：蹬地→转髋→转肩→抬肘→前臂内旋→手指抓紧",
+    "肘要领先，拍头最后才到；不是整条手臂一起抡"
+   ],
+   "errors": [
+    "握拍太紧，前臂很快酸",
+    "虎口对宽面，拍面控制不稳",
+    "只用手臂抡，不用身体",
+    "肘掉下来，击球点变低",
+    "全程用力，没有放松和加速"
+   ],
+   "cues": [
+    "松—紧—松",
+    "肘先走，手后到",
+    "像甩鞭子，不像抡锤子"
+   ],
+   "checks": [
+    "空挥 20 次能听到明显加速声",
+    "前臂不酸、肩不痛",
+    "击球瞬间拍面正",
+    "动作 20 次不变形"
+   ],
+   "videoIds": [
+    "BV1u54y1T7h4",
+    "BV1W94y1a73a",
+    "BV1rroWYHE65",
+    "BV1DJUiY1Egb",
+    "BV1bJ4m1L7zr"
+   ],
+   "videos": [
+    {
+     "bvid": "BV1u54y1T7h4",
+     "title": "刘辉教练一个视频解答你握拍所有问题",
+     "url": "https://www.bilibili.com/video/BV1u54y1T7h4",
+     "length": "15:27",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1W94y1a73a",
+     "title": "准备动作和架拍比你想象的更重要！刘辉教练教你做好这点直接提升一个级别 就是高手也未必知道的细节",
+     "url": "https://www.bilibili.com/video/BV1W94y1a73a",
+     "length": "05:25",
+     "coach": "大G羽毛球"
+    },
+    {
+     "bvid": "BV1rroWYHE65",
+     "title": "正确内旋动作/发力动作！内旋不对就没有鞭打发力，不仅切球还减速，打球不响【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1rroWYHE65",
+     "length": "13:38",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1DJUiY1Egb",
+     "title": "为什么你们打球没有爆发力？手指发力/集中发力/鞭打发力全都做错了？放松抓紧方法就没做对【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1DJUiY1Egb",
+     "length": "15:00",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1bJ4m1L7zr",
+     "title": "刘辉教练各角度挥拍动作慢动作展示，因为你我会记住那一分钟",
+     "url": "https://www.bilibili.com/video/BV1bJ4m1L7zr",
+     "length": "02:43",
+     "coach": "石宇奇头号铁粉_吃土"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d01",
+     "cat": "grip",
+     "name": "握拍切换",
+     "mode": "单人",
+     "level": 1,
+     "duration": "5 分钟",
+     "sets": "3 组 × 20 次",
+     "purpose": "建立正反手握拍切换的肌肉记忆。",
+     "steps": [
+      "正手握拍，虎口对窄边",
+      "手指松开，转到反手握拍，拇指顶宽面",
+      "再转回正手，速度由慢到快"
+     ],
+     "cue": "松—转—紧",
+     "mistake": "握拍太紧，转换卡顿"
+    },
+    {
+     "id": "d02",
+     "cat": "grip",
+     "name": "对镜空挥",
+     "mode": "单人",
+     "level": 1,
+     "duration": "8 分钟",
+     "sets": "3 组 × 20 次",
+     "purpose": "检查架拍、抬肘、内旋、随挥。",
+     "steps": [
+      "侧身架拍，拍头立起",
+      "抬肘，前臂内旋，慢动作挥到左下方",
+      "对镜检查肘高度和拍面"
+     ],
+     "cue": "肘先走，手后到",
+     "mistake": "掉肘、只用手臂"
+    },
+    {
+     "id": "d03",
+     "cat": "grip",
+     "name": "无球蹬转",
+     "mode": "单人",
+     "level": 1,
+     "duration": "6 分钟",
+     "sets": "3 组 × 15 次",
+     "purpose": "体会蹬地—转髋—转肩的力量传导。",
+     "steps": [
+      "双脚与肩同宽，右脚后撤",
+      "蹬右脚，转髋转肩，非持拍手指向前方",
+      "回到准备姿势，重复"
+     ],
+     "cue": "脚—髋—肩—手",
+     "mistake": "只转肩不蹬地"
+    },
+    {
+     "id": "d04",
+     "cat": "grip",
+     "name": "毛巾鞭打",
+     "mode": "单人",
+     "level": 1,
+     "duration": "5 分钟",
+     "sets": "3 组 × 15 次",
+     "purpose": "用毛巾体会鞭打和放松加速。",
+     "steps": [
+      "拿一条毛巾，像握拍一样握住一端",
+      "慢速抬起，突然加速向下甩",
+      "听毛巾的“啪”声"
+     ],
+     "cue": "放松加速，不要全程用力",
+     "mistake": "手臂僵硬，没有加速"
+    },
+    {
+     "id": "d05",
+     "cat": "grip",
+     "name": "握力松紧",
+     "mode": "单人",
+     "level": 1,
+     "duration": "4 分钟",
+     "sets": "3 组 × 20 次",
+     "purpose": "练习击球瞬间抓紧、平时放松。",
+     "steps": [
+      "握拍放松，手指几乎不发力",
+      "想象击球瞬间，手指突然抓紧",
+      "保持 1 秒，再放松"
+     ],
+     "cue": "松—紧—松",
+     "mistake": "全程紧握"
+    }
+   ]
+  },
+  {
+   "id": "clear",
+   "name": "高远球",
+   "icon": "🎯",
+   "tagline": "万球之母，后场到位才有资格谈进攻",
+   "goal": "把球又高又远打到对方底线，建立稳定的后场过渡与进攻起点。",
+   "keyPoints": [
+    "侧身，非持拍手指向来球",
+    "击球点在右肩前上方，尽量抢高",
+    "肘抬高，前臂内旋，拍面正",
+    "随挥到身体左下方，不要急停",
+    "击球后立刻回中心"
+   ],
+   "errors": [
+    "正对球网、不侧身",
+    "击球点低或落在身后",
+    "只用手臂、不转体",
+    "拍面切球，球飘不远",
+    "打完站在原地看球"
+   ],
+   "cues": [
+    "侧身、抬肘、找高点",
+    "打到后场，不是打高",
+    "打完就回中"
+   ],
+   "checks": [
+    "20 个高远 14 个到底线",
+    "弧线过顶，不被中前场拦截",
+    "击球点在右肩前上方",
+    "肩不痛"
+   ],
+   "videoIds": [
+    "BV1id4y1h7yf",
+    "BV1Z64y1F7Ys",
+    "BV1nJ4m1g7hG",
+    "BV1dJBnBCEjs"
+   ],
+   "videos": [
+    {
+     "bvid": "BV1id4y1h7yf",
+     "title": "刘辉教练教你高远球",
+     "url": "https://www.bilibili.com/video/BV1id4y1h7yf",
+     "length": "11:23",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1Z64y1F7Ys",
+     "title": "高远球打不到位？转身挥拍老发不上力？来看看你是不是跟他们一样有同样的问题。",
+     "url": "https://www.bilibili.com/video/BV1Z64y1F7Ys",
+     "length": "07:53",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1nJ4m1g7hG",
+     "title": "迄今为止最详细的正手发高远球教程，学到位 发球就能拿分",
+     "url": "https://www.bilibili.com/video/BV1nJ4m1g7hG",
+     "length": "06:56",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1dJBnBCEjs",
+     "title": "【反手高远球】的正确发力方法和借力方法！转换重心是关键！【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1dJBnBCEjs",
+     "length": "15:00",
+     "coach": "李宇轩教练"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d06",
+     "cat": "clear",
+     "name": "高远多球",
+     "mode": "教练/搭档",
+     "level": 1,
+     "duration": "12 分钟",
+     "sets": "4 组 × 15 个",
+     "purpose": "建立稳定高远球动作。",
+     "steps": [
+      "搭档发高远球到你后场",
+      "侧身退步，抢高点击球",
+      "目标落到双打后场线内"
+     ],
+     "cue": "侧身、抬肘、找高点",
+     "mistake": "击球点低、只用手臂"
+    },
+    {
+     "id": "d07",
+     "cat": "clear",
+     "name": "高远对拉",
+     "mode": "搭档",
+     "level": 1,
+     "duration": "10 分钟",
+     "sets": "3 组 × 10 分钟",
+     "purpose": "在回合中稳定高远球。",
+     "steps": [
+      "两人半场对拉高远",
+      "每拍回中心",
+      "目标连续 10 拍不失误"
+     ],
+     "cue": "打完就回中",
+     "mistake": "站着看球、不回动"
+    },
+    {
+     "id": "d08",
+     "cat": "clear",
+     "name": "高远+回动",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "3 组 × 10 个",
+     "purpose": "把高远球和回动连起来。",
+     "steps": [
+      "搭档喂后场两点",
+      "你移动击球后回中心",
+      "连续 10 个不休息"
+     ],
+     "cue": "击球—回中—再启动",
+     "mistake": "回动慢、拖步"
+    },
+    {
+     "id": "d09",
+     "cat": "clear",
+     "name": "发高远+第三拍",
+     "mode": "搭档",
+     "level": 1,
+     "duration": "10 分钟",
+     "sets": "3 组 × 20 个",
+     "purpose": "发球后立刻准备第三拍。",
+     "steps": [
+      "正手发高远",
+      "发完立刻进入防守准备",
+      "搭档回高远，你打第三拍"
+     ],
+     "cue": "发球即主动",
+     "mistake": "发完站着看"
+    },
+    {
+     "id": "d10",
+     "cat": "clear",
+     "name": "高远定点",
+     "mode": "教练/多球",
+     "level": 1,
+     "duration": "8 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "固定击球点和拍面。",
+     "steps": [
+      "搭档连续喂同一落点",
+      "你只打直线高远",
+      "每次击球后检查拍面"
+     ],
+     "cue": "拍面正，打到后场",
+     "mistake": "拍面切球"
+    }
+   ]
+  },
+  {
+   "id": "smash",
+   "name": "杀球",
+   "icon": "💥",
+   "tagline": "方法大于力量，下压和落点比蛮力重要",
+   "goal": "在正确击球点下压，做到能过网、能变线、肩不痛。",
+   "keyPoints": [
+    "侧身架拍，非持拍手抬高",
+    "击球点在右肩前上方，比高远更靠前",
+    "肘领先，前臂内旋下压",
+    "腰腹参与，别只用手臂",
+    "落地屈膝缓冲，杀完立刻回中"
+   ],
+   "errors": [
+    "击球点靠后，杀球下网",
+    "拍面太平，压不下去",
+    "只用手臂，肩肘痛",
+    "起跳太早或太晚",
+    "落地直腿，膝盖痛"
+   ],
+   "cues": [
+    "高点、前点、下压",
+    "肘先到，拍后到",
+    "杀完立刻回中"
+   ],
+   "checks": [
+    "20 个杀球 12 个过网下压",
+    "肩不痛",
+    "能杀直线/斜线",
+    "杀上网能衔接"
+   ],
+   "videoIds": [
+    "BV1Hv41117wQ",
+    "BV1fH4y1L7aT",
+    "BV17L411k79K",
+    "BV1hikDYzEjt",
+    "BV1hG9hYyEAS"
+   ],
+   "videos": [
+    {
+     "bvid": "BV1Hv41117wQ",
+     "title": "说真的，杀球杀的好，是方法，不是力量！先教你们一些基础的再进入正题！",
+     "url": "https://www.bilibili.com/video/BV1Hv41117wQ",
+     "length": "15:02",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1fH4y1L7aT",
+     "title": "暴力杀球，鞭打/闪动发力是如何正确的做？教你如何打出有速度，隐蔽与突然的球！【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1fH4y1L7aT",
+     "length": "18:42",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV17L411k79K",
+     "title": "刘辉教练教你点杀新版",
+     "url": "https://www.bilibili.com/video/BV17L411k79K",
+     "length": "06:14",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1hikDYzEjt",
+     "title": "双腿起跳杀球的学习秘诀！学了轻松正确发力，当个大炮，一杀就得分！【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1hikDYzEjt",
+     "length": "13:55",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1hG9hYyEAS",
+     "title": "林丹【劈杀对角】必杀技！轻松学会！【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1hG9hYyEAS",
+     "length": "14:44",
+     "coach": "李宇轩教练"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d11",
+     "cat": "smash",
+     "name": "原地杀球",
+     "mode": "教练/搭档",
+     "level": 1,
+     "duration": "12 分钟",
+     "sets": "4 组 × 15 个",
+     "purpose": "建立原地杀球的下压感。",
+     "steps": [
+      "搭档喂中场高球",
+      "侧身架拍，抢高点下压",
+      "目标过网下压"
+     ],
+     "cue": "高点、前点、下压",
+     "mistake": "击球点后、拍面平"
+    },
+    {
+     "id": "d12",
+     "cat": "smash",
+     "name": "点杀",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "8 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "练小动作、快出手。",
+     "steps": [
+      "架拍后不拉大臂",
+      "手腕手指快速下压",
+      "落点打对方肩部/空档"
+     ],
+     "cue": "小动作，快出手",
+     "mistake": "动作太大，被预判"
+    },
+    {
+     "id": "d13",
+     "cat": "smash",
+     "name": "杀上网",
+     "mode": "教练/多球",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "3 组 × 10 个",
+     "purpose": "杀球后衔接上网。",
+     "steps": [
+      "杀直线",
+      "立刻上网封网/放网",
+      "回中心"
+     ],
+     "cue": "杀完就上网",
+     "mistake": "杀完站着看"
+    },
+    {
+     "id": "d14",
+     "cat": "smash",
+     "name": "跳杀起跳",
+     "mode": "单人/多球",
+     "level": 3,
+     "duration": "8 分钟",
+     "sets": "3 组 × 8 个",
+     "purpose": "练起跳时机和落地缓冲。",
+     "steps": [
+      "先无球起跳，练摆臂和落地",
+      "再跳杀多球",
+      "落地屈膝，立刻回中"
+     ],
+     "cue": "先起跳，再挥拍",
+     "mistake": "起跳太早、落地直腿"
+    },
+    {
+     "id": "d15",
+     "cat": "smash",
+     "name": "杀球落点",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "8 分钟",
+     "sets": "3 组 × 10 个",
+     "purpose": "练直线/斜线变化。",
+     "steps": [
+      "搭档喂球，你杀直线 5 个",
+      "再杀斜线 5 个",
+      "目标打到边线附近"
+     ],
+     "cue": "看空档，变线路",
+     "mistake": "只杀一条线"
+    }
+   ]
+  },
+  {
+   "id": "drop",
+   "name": "吊球",
+   "icon": "🪶",
+   "tagline": "用杀球动作骗人，用切击让球贴网",
+   "goal": "动作与高远/杀球一致，拍面切击球托，把球吊到对方网前。",
+   "keyPoints": [
+    "准备动作与高远/杀球保持一致",
+    "击球点要高，不要等球下落",
+    "拍面切击球托侧面，不是推球",
+    "手腕手指控制力度，越轻越要放松",
+    "吊完立刻回中，防对手放网"
+   ],
+   "errors": [
+    "动作提前变慢，被对手识破",
+    "拍面推而不是切，球飞过头",
+    "吊球过高，被对手扑",
+    "只吊直线，线路单一",
+    "吊完站着看"
+   ],
+   "cues": [
+    "动作像杀球，出手像切菜",
+    "切球托，不切羽毛",
+    "看对手站位再选线"
+   ],
+   "checks": [
+    "15 个吊球 9 个贴网",
+    "动作隐蔽，对手难预判",
+    "能吊直线/斜线",
+    "吊完能回中"
+   ],
+   "videoIds": [
+    "BV1uN411G7oK",
+    "BV1cr421g7m6",
+    "BV17YTczNEfq",
+    "BV1e4421S76x",
+    "BV1iF411k7R2"
+   ],
+   "videos": [
+    {
+     "bvid": "BV1uN411G7oK",
+     "title": "怎么打好劈球？刘辉教练一个视频讲懂讲透劈吊及配套变拍技术",
+     "url": "https://www.bilibili.com/video/BV1uN411G7oK",
+     "length": "10:45",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1cr421g7m6",
+     "title": "滑板吊球！如何做的有隐蔽性又丝滑的滑板？为什么你们却吊的又远又高？【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1cr421g7m6",
+     "length": "23:12",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV17YTczNEfq",
+     "title": "收吊球：特别省力且威胁力大的得分技术！【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV17YTczNEfq",
+     "length": "15:00",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1e4421S76x",
+     "title": "头顶区滑板吊球教学！小师妹示范动作超帅！",
+     "url": "https://www.bilibili.com/video/BV1e4421S76x",
+     "length": "09:22",
+     "coach": "大G羽毛球"
+    },
+    {
+     "bvid": "BV1iF411k7R2",
+     "title": "劈吊球完整教学来啦！刘辉教练教你轻吊劈吊重劈的关键技巧！看不懂的多看几遍 别再错过十亿了",
+     "url": "https://www.bilibili.com/video/BV1iF411k7R2",
+     "length": "10:15",
+     "coach": "大G羽毛球"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d16",
+     "cat": "drop",
+     "name": "劈吊多球",
+     "mode": "教练/搭档",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "4 组 × 15 个",
+     "purpose": "建立劈吊切击感。",
+     "steps": [
+      "动作像高远/杀球",
+      "拍面切击球托侧面",
+      "目标贴网"
+     ],
+     "cue": "切球托，不切羽毛",
+     "mistake": "推球、吊太高"
+    },
+    {
+     "id": "d17",
+     "cat": "drop",
+     "name": "滑板吊球",
+     "mode": "搭档",
+     "level": 3,
+     "duration": "10 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "练滑板吊球的隐蔽性。",
+     "steps": [
+      "架拍后拍面从后向前滑切",
+      "手腕放松，动作小而快",
+      "目标贴网"
+     ],
+     "cue": "滑，不是推",
+     "mistake": "动作太大、提前减速"
+    },
+    {
+     "id": "d18",
+     "cat": "drop",
+     "name": "收吊",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "8 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "练省力、隐蔽的收吊。",
+     "steps": [
+      "动作与杀球一致",
+      "击球瞬间收力，切击球托",
+      "目标贴网"
+     ],
+     "cue": "动作大，出手轻",
+     "mistake": "收力太早，被识破"
+    },
+    {
+     "id": "d19",
+     "cat": "drop",
+     "name": "杀吊结合",
+     "mode": "教练/多球",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "3 组 × 10 组",
+     "purpose": "让对手无法判断杀还是吊。",
+     "steps": [
+      "杀一拍，吊一拍",
+      "动作保持一致",
+      "落点一深一浅"
+     ],
+     "cue": "同一个动作，两种结果",
+     "mistake": "吊球动作变慢"
+    },
+    {
+     "id": "d20",
+     "cat": "drop",
+     "name": "吊上网",
+     "mode": "搭档",
+     "level": 1,
+     "duration": "8 分钟",
+     "sets": "3 组 × 10 个",
+     "purpose": "吊球后衔接上网。",
+     "steps": [
+      "吊直线",
+      "立刻上网准备封网",
+      "回中心"
+     ],
+     "cue": "吊完就上网",
+     "mistake": "吊完站着看"
+    }
+   ]
+  },
+  {
+   "id": "net",
+   "name": "网前",
+   "icon": "🕸️",
+   "tagline": "拍头抬起、跨步稳住、手指控制",
+   "goal": "掌握放网、搓球、挑球、勾球、推球、封网，做到稳定、隐蔽、贴网。",
+   "keyPoints": [
+    "拍头始终高于手腕",
+    "先跨步站稳，再出手",
+    "手指控制拍面，动作越小越隐蔽",
+    "抢高点，不要等球下落",
+    "出球后立刻准备下一拍"
+   ],
+   "errors": [
+    "拍头低，被动挑高",
+    "伸手够球，重心不稳",
+    "搓球过高，被扑",
+    "勾球动作太大，提前暴露",
+    "封网漏球"
+   ],
+   "cues": [
+    "拍头永远高于手腕",
+    "先跨步，再出手",
+    "小动作，快出手"
+   ],
+   "checks": [
+    "放网 20 个 12 个贴网",
+    "挑球 20 个 14 个到底线",
+    "封网 20 个 12 个过网下压",
+    "动作不提前暴露"
+   ],
+   "videoIds": [
+    "BV1mS4y187pc",
+    "BV1Pj411D7nH",
+    "BV1ST421k7XM",
+    "BV1q22WYQEhN",
+    "BV1ZW421X75r"
+   ],
+   "videos": [
+    {
+     "bvid": "BV1mS4y187pc",
+     "title": "网前技术，搓球，勾球，推球，挑球，扑球！怎么做的隐蔽，稳和有威胁力！【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1mS4y187pc",
+     "length": "13:20",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1Pj411D7nH",
+     "title": "不看错过一个亿的 刘辉教练详解网前放网搓球",
+     "url": "https://www.bilibili.com/video/BV1Pj411D7nH",
+     "length": "09:39",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1ST421k7XM",
+     "title": "常被人忽视的黄金技术——挑球，你的挑球真的到位吗？",
+     "url": "https://www.bilibili.com/video/BV1ST421k7XM",
+     "length": "09:50",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1q22WYQEhN",
+     "title": "勾球的秘诀！如何像顶尖球员打个贴网，快速，隐蔽的勾球？关键就是“公鸡” 对，没错，🐓 【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1q22WYQEhN",
+     "length": "21:13",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1ZW421X75r",
+     "title": "封网再也不漏球的秘诀！让你每一个球都可以封着！【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1ZW421X75r",
+     "length": "23:05",
+     "coach": "李宇轩教练"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d21",
+     "cat": "net",
+     "name": "放网",
+     "mode": "搭档",
+     "level": 1,
+     "duration": "10 分钟",
+     "sets": "4 组 × 20 个",
+     "purpose": "练拍面控制和贴网。",
+     "steps": [
+      "搭档喂网前球",
+      "跨步，拍头抬起",
+      "轻碰球托，过网即下坠"
+     ],
+     "cue": "拍头高于手腕",
+     "mistake": "拍头低、伸手够球"
+    },
+    {
+     "id": "d22",
+     "cat": "net",
+     "name": "搓球",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "4 组 × 20 个",
+     "purpose": "练旋转和贴网。",
+     "steps": [
+      "拍面斜切球托底部",
+      "手指快速捻动",
+      "目标过网即下坠"
+     ],
+     "cue": "小动作，快捻动",
+     "mistake": "动作大、球过高"
+    },
+    {
+     "id": "d23",
+     "cat": "net",
+     "name": "挑球",
+     "mode": "搭档",
+     "level": 1,
+     "duration": "10 分钟",
+     "sets": "4 组 × 20 个",
+     "purpose": "练挑球到位。",
+     "steps": [
+      "跨步到网前",
+      "拍面向上，短促发力",
+      "目标到底线"
+     ],
+     "cue": "又高又远",
+     "mistake": "只挑高不挑远"
+    },
+    {
+     "id": "d24",
+     "cat": "net",
+     "name": "勾球",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "8 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "练勾对角和隐蔽性。",
+     "steps": [
+      "拍头抬起，动作小",
+      "手腕手指带球过网",
+      "目标过中线后下坠"
+     ],
+     "cue": "带过去，不是打过去",
+     "mistake": "动作大、球过高"
+    },
+    {
+     "id": "d25",
+     "cat": "net",
+     "name": "封网",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "8 分钟",
+     "sets": "3 组 × 20 个",
+     "purpose": "练封网反应和拍头高度。",
+     "steps": [
+      "搭档喂网前平球",
+      "拍头抬起，小动作下压",
+      "回位准备下一拍"
+     ],
+     "cue": "拍头抬起，别漏",
+     "mistake": "拍头低、反应慢"
+    }
+   ]
+  },
+  {
+   "id": "backhand",
+   "name": "反手",
+   "icon": "🔄",
+   "tagline": "拇指顶、肘先出、先过渡再高远",
+   "goal": "建立反手握拍、发力、高远、过渡和抽球，摆脱“反手被一推就死”。",
+   "keyPoints": [
+    "反手握拍拇指顶宽面",
+    "侧身背对球网，击球点在右肩前上方",
+    "肘先出，前臂旋转，不是手腕甩",
+    "先练过渡，再练高远",
+    "击球后回中，准备下一拍"
+   ],
+   "errors": [
+    "用正手握拍打反手",
+    "肘不抬，击球点低",
+    "只用手腕，容易痛",
+    "身体正对球网，发不上力",
+    "一上来就想反手杀"
+   ],
+   "cues": [
+    "拇指顶，肘先出",
+    "背对球网，拍面朝上",
+    "先过渡，再高远"
+   ],
+   "checks": [
+    "反手高远 15 个 9 个到后场",
+    "反手过渡 10 个 7 个到位",
+    "肩不痛",
+    "能变直线/斜线"
+   ],
+   "videoIds": [
+    "BV1T34y1772e",
+    "BV1Pp4y1K7Pb",
+    "BV1dJBnBCEjs",
+    "BV1uDofYAEQa",
+    "BV1V5GP6YEkw"
+   ],
+   "videos": [
+    {
+     "bvid": "BV1T34y1772e",
+     "title": "反手怎么打？到底有多少种握拍方法？为什么发不上力？",
+     "url": "https://www.bilibili.com/video/BV1T34y1772e",
+     "length": "28:48",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1Pp4y1K7Pb",
+     "title": "反手想发力却发不上怎么办？刘教练用自己不同时期的反手动作教大家反手发力",
+     "url": "https://www.bilibili.com/video/BV1Pp4y1K7Pb",
+     "length": "05:40",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1dJBnBCEjs",
+     "title": "【反手高远球】的正确发力方法和借力方法！转换重心是关键！【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1dJBnBCEjs",
+     "length": "15:00",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1uDofYAEQa",
+     "title": "超级干货的超长反手过渡教程，想反手不再被一推就死，赶紧搬好小板凳认真听吧",
+     "url": "https://www.bilibili.com/video/BV1uDofYAEQa",
+     "length": "30:11",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1V5GP6YEkw",
+     "title": "双打反手被推顶不出去老被扑？一个视频教会你全方位反手抽球反手高远，把对手顶到哭",
+     "url": "https://www.bilibili.com/video/BV1V5GP6YEkw",
+     "length": "16:56",
+     "coach": "石宇奇头号铁粉_吃土"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d26",
+     "cat": "backhand",
+     "name": "反手空挥",
+     "mode": "单人",
+     "level": 1,
+     "duration": "8 分钟",
+     "sets": "3 组 × 20 次",
+     "purpose": "建立反手握拍和肘先出。",
+     "steps": [
+      "反手握拍，拇指顶宽面",
+      "侧身背对球网，肘先出",
+      "前臂旋转，随挥"
+     ],
+     "cue": "拇指顶，肘先出",
+     "mistake": "正手握拍、肘不抬"
+    },
+    {
+     "id": "d27",
+     "cat": "backhand",
+     "name": "反手高远多球",
+     "mode": "教练/搭档",
+     "level": 2,
+     "duration": "12 分钟",
+     "sets": "4 组 × 15 个",
+     "purpose": "练反手高远到位。",
+     "steps": [
+      "搭档喂反手后场",
+      "侧身，抢高点",
+      "目标到后场"
+     ],
+     "cue": "背对球网，拍面朝上",
+     "mistake": "击球点低、只用手腕"
+    },
+    {
+     "id": "d28",
+     "cat": "backhand",
+     "name": "反手过渡",
+     "mode": "搭档",
+     "level": 1,
+     "duration": "10 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "练直线/斜线过渡。",
+     "steps": [
+      "搭档喂反手区",
+      "先过渡直线 5 个",
+      "再过渡斜线 5 个"
+     ],
+     "cue": "先过渡，再高远",
+     "mistake": "一上来就想发力"
+    },
+    {
+     "id": "d29",
+     "cat": "backhand",
+     "name": "反手抽球",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "3 组 × 20 个",
+     "purpose": "练反手抽球和变线。",
+     "steps": [
+      "搭档平抽到你反手",
+      "小动作抽回",
+      "连续 10 拍"
+     ],
+     "cue": "小动作，借力",
+     "mistake": "大动作、手腕甩"
+    },
+    {
+     "id": "d30",
+     "cat": "backhand",
+     "name": "反手被动",
+     "mode": "教练/多球",
+     "level": 3,
+     "duration": "8 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "练被动时先过渡再回中。",
+     "steps": [
+      "搭档喂反手底线",
+      "你顶高远/过渡",
+      "立刻回中"
+     ],
+     "cue": "先顶起来，再回中",
+     "mistake": "想一拍打死"
+    }
+   ]
+  },
+  {
+   "id": "footwork",
+   "name": "步伐",
+   "icon": "👟",
+   "tagline": "启动、跨步、回动，简洁比花哨重要",
+   "goal": "建立“启动—移动—击球—回动”的循环，让六点步伐连贯、可重复。",
+   "keyPoints": [
+    "对方击球瞬间落地启动，不要提前跳",
+    "远球用交叉步，近球用并步",
+    "最后一步跨大，重心压下去",
+    "击球后回中心，回动即启动",
+    "保持低重心，不要站直"
+   ],
+   "errors": [
+    "站死，没有启动",
+    "启动太早或太晚",
+    "步伐碎、乱、多",
+    "击球后不回动",
+    "重心太高，跨不出去"
+   ],
+   "cues": [
+    "对方击球，我落地启动",
+    "最后一步跨出去",
+    "打完回中心"
+   ],
+   "checks": [
+    "六点步伐 3 组连贯",
+    "后场后退能侧身",
+    "接吊最后一步能跨到",
+    "回动不拖步"
+   ],
+   "videoIds": [
+    "BV1qY411778G",
+    "BV1g6421u7oM",
+    "BV1Ut4y1U7x9",
+    "BV1XGdVYqEeM",
+    "BV1fZ421K7Zk",
+    "BV1FmMP6KEDF"
+   ],
+   "videos": [
+    {
+     "bvid": "BV1qY411778G",
+     "title": "为什么做了启动反而接不到球！！启动感觉是个多余动作，并没帮上忙【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1qY411778G",
+     "length": "21:03",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1g6421u7oM",
+     "title": "到底哪些步伐训练最有效，最适合你呢？哪些步伐训练可以提高速度和爆发力【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1g6421u7oM",
+     "length": "24:17",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1Ut4y1U7x9",
+     "title": "场地太大接不了球，对的步伐很关键！你知道什么时候用并步，什么时候用交叉步吗？",
+     "url": "https://www.bilibili.com/video/BV1Ut4y1U7x9",
+     "length": "09:02",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1XGdVYqEeM",
+     "title": "怎样能让你的步伐简练又迅速？刘辉教练剖析高政泽国家队步伐，让你在球场上快人一步",
+     "url": "https://www.bilibili.com/video/BV1XGdVYqEeM",
+     "length": "13:58",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1fZ421K7Zk",
+     "title": "接吊球老是差半步?极大可能是步法原因，刘辉教练教你正确接吊步伐",
+     "url": "https://www.bilibili.com/video/BV1fZ421K7Zk",
+     "length": "05:54",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1FmMP6KEDF",
+     "title": "打球没有【连贯性】到底怎么办，步伐都练熟悉了但打球时就是莫名的连贯不上。今天帮你们解决这难题【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1FmMP6KEDF",
+     "length": "14:50",
+     "coach": "李宇轩教练"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d31",
+     "cat": "footwork",
+     "name": "六点步伐",
+     "mode": "单人",
+     "level": 1,
+     "duration": "8 分钟",
+     "sets": "3 组 × 6 点",
+     "purpose": "建立六点方向步伐。",
+     "steps": [
+      "从中心出发，依次到六个点",
+      "最后一步跨大，回中心",
+      "保持低重心"
+     ],
+     "cue": "启动—跨步—回中",
+     "mistake": "步伐碎、重心高"
+    },
+    {
+     "id": "d32",
+     "cat": "footwork",
+     "name": "启动反应",
+     "mode": "搭档",
+     "level": 1,
+     "duration": "6 分钟",
+     "sets": "3 组 × 15 次",
+     "purpose": "练对方击球瞬间启动。",
+     "steps": [
+      "搭档随机指向一个方向",
+      "你在搭档出手瞬间启动",
+      "跑 2 步回中心"
+     ],
+     "cue": "对方击球，我启动",
+     "mistake": "提前跳、站死"
+    },
+    {
+     "id": "d33",
+     "cat": "footwork",
+     "name": "后场两点后退",
+     "mode": "多球",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "4 组 × 10 次",
+     "purpose": "练后场后退和侧身。",
+     "steps": [
+      "搭档喂正手/头顶后场",
+      "侧身后退，击球",
+      "回中心"
+     ],
+     "cue": "侧身退，不要背对",
+     "mistake": "后退慢、正对球网"
+    },
+    {
+     "id": "d34",
+     "cat": "footwork",
+     "name": "接吊上网",
+     "mode": "多球",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "3 组 × 10 次",
+     "purpose": "练接吊最后一步跨步。",
+     "steps": [
+      "搭档吊网前",
+      "启动上网，最后一步跨大",
+      "放网/挑球后回中"
+     ],
+     "cue": "最后一步跨出去",
+     "mistake": "差半步、伸手够"
+    },
+    {
+     "id": "d35",
+     "cat": "footwork",
+     "name": "全场四点",
+     "mode": "多球",
+     "level": 3,
+     "duration": "12 分钟",
+     "sets": "3 组 × 10 个",
+     "purpose": "练全场连贯。",
+     "steps": [
+      "搭档随机喂四个角",
+      "移动击球，回中心",
+      "保持节奏"
+     ],
+     "cue": "打完就回中",
+     "mistake": "回动慢、动作变形"
+    }
+   ]
+  },
+  {
+   "id": "serve",
+   "name": "发球与接发",
+   "icon": "🎬",
+   "tagline": "发球即主动，接发抢高点",
+   "goal": "正手发高远稳定到位，双打发小球低平，接发能下压或推腰。",
+   "keyPoints": [
+    "正手发高远：侧身、抛球稳、击球点高",
+    "双打发小球：低平过网，落点贴前发球线",
+    "接发站位靠前，拍头抬起",
+    "观察对手站位和握拍，选择推腰/放网/下压",
+    "发完立刻准备第三拍"
+   ],
+   "errors": [
+    "发球过高，被扑",
+    "发球下网",
+    "接发站太死",
+    "接发回球过高",
+    "发完不看对手"
+   ],
+   "cues": [
+    "发球即主动",
+    "低平过网，落点贴线",
+    "接发抢高点"
+   ],
+   "checks": [
+    "正手发高远 20 个 14 个到位",
+    "双打发球 20 个 14 个低平",
+    "接发能下压/推腰",
+    "发完有第三拍准备"
+   ],
+   "videoIds": [
+    "BV1nJ4m1g7hG",
+    "BV1sh411X7Af",
+    "BV1h5411L7qq",
+    "BV1vMZqYLEcR",
+    "BV1YVpte7EtW"
+   ],
+   "videos": [
+    {
+     "bvid": "BV1nJ4m1g7hG",
+     "title": "迄今为止最详细的正手发高远球教程，学到位 发球就能拿分",
+     "url": "https://www.bilibili.com/video/BV1nJ4m1g7hG",
+     "length": "06:56",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1sh411X7Af",
+     "title": "羽毛球双打发球教学 看了这视频让你的双打发球更隐蔽更具有威胁力！从发球就开始建立优势！",
+     "url": "https://www.bilibili.com/video/BV1sh411X7Af",
+     "length": "21:54",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1h5411L7qq",
+     "title": "双打接发教学。如何一直保持主动，就算对方发的再好的球，都可以下压，可以一拍限制对方回球，如何打不同的高水平技术等",
+     "url": "https://www.bilibili.com/video/BV1h5411L7qq",
+     "length": "15:56",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1vMZqYLEcR",
+     "title": "不看错过十个亿，高阶双打入门必看的接发框架取位教学，比撒哈拉沙漠都干",
+     "url": "https://www.bilibili.com/video/BV1vMZqYLEcR",
+     "length": "13:34",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1YVpte7EtW",
+     "title": "不看错过十个亿的思维提高课：如何根据对手特点选择配套发球？双打发球老是被推怎么办？",
+     "url": "https://www.bilibili.com/video/BV1YVpte7EtW",
+     "length": "13:02",
+     "coach": "石宇奇头号铁粉_吃土"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d36",
+     "cat": "serve",
+     "name": "正手发高远",
+     "mode": "单人/搭档",
+     "level": 1,
+     "duration": "10 分钟",
+     "sets": "3 组 × 20 个",
+     "purpose": "练发球又高又远。",
+     "steps": [
+      "侧身站位，抛球稳定",
+      "击球点在身体右前方",
+      "目标到底线"
+     ],
+     "cue": "又高又远",
+     "mistake": "发球过高/下网"
+    },
+    {
+     "id": "d37",
+     "cat": "serve",
+     "name": "双打发小球",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "4 组 × 20 个",
+     "purpose": "练低平发球和落点。",
+     "steps": [
+      "反手发球，拍面稳定",
+      "过网高度低",
+      "落点贴前发球线"
+     ],
+     "cue": "低平过网，落点贴线",
+     "mistake": "发球太高"
+    },
+    {
+     "id": "d38",
+     "cat": "serve",
+     "name": "接发下压",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "练接发抢高点下压。",
+     "steps": [
+      "站位靠前，拍头抬起",
+      "抢高点推腰/下压",
+      "立刻准备第三拍"
+     ],
+     "cue": "接发抢高点",
+     "mistake": "站太死、回球过高"
+    },
+    {
+     "id": "d39",
+     "cat": "serve",
+     "name": "接发推腰",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "8 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "练推腰落点。",
+     "steps": [
+      "接发推对方中路/腰部",
+      "落点过中场",
+      "准备封网"
+     ],
+     "cue": "推腰，不推高",
+     "mistake": "推球过高"
+    },
+    {
+     "id": "d40",
+     "cat": "serve",
+     "name": "发接发计分",
+     "mode": "搭档",
+     "level": 3,
+     "duration": "10 分钟",
+     "sets": "3 组 × 10 分",
+     "purpose": "在压力下练发接发。",
+     "steps": [
+      "只打前四拍",
+      "发球方得分/接发方得分",
+      "记录失误原因"
+     ],
+     "cue": "前四拍决定主动",
+     "mistake": "发完不看、接发保守"
+    }
+   ]
+  },
+  {
+   "id": "defense",
+   "name": "防守与平抽",
+   "icon": "🛡️",
+   "tagline": "拍头抬起、重心下沉、借力变线",
+   "goal": "接杀能回后场，平抽能连续，防守能变线反攻。",
+   "keyPoints": [
+    "拍头抬起，重心下沉",
+    "小动作，借力打力",
+    "接杀挡斜线或抽后场",
+    "平抽时拍面稳定，手腕不要乱甩",
+    "防守后立刻回中"
+   ],
+   "errors": [
+    "拍头低，接杀被动",
+    "站直，重心高",
+    "大动作抡，来不及",
+    "只挡不抽，被对手连续进攻",
+    "防守后不回位"
+   ],
+   "cues": [
+    "拍头抬起，重心下沉",
+    "借力打力，不要抡",
+    "挡斜线，抽后场"
+   ],
+   "checks": [
+    "平抽 30 秒不失误",
+    "接杀 10 个 7 个回后场",
+    "能变线",
+    "防守后能回中"
+   ],
+   "videoIds": [
+    "BV128fwYTEGo",
+    "BV1Y5kMY9ELd",
+    "BV1ZHhRzyE16",
+    "BV1idUjBfELZ",
+    "BV1EEga62EMt"
+   ],
+   "videos": [
+    {
+     "bvid": "BV128fwYTEGo",
+     "title": "正手底线被动抽球是最困扰球员的技术，很难发力同时回位也难！几分钟解决这难题【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV128fwYTEGo",
+     "length": "14:38",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1Y5kMY9ELd",
+     "title": "羽毛球万能平抽挡教学！职业级抽档握拍细节！进阶必学 平抽档直接进入专业级！价值十亿",
+     "url": "https://www.bilibili.com/video/BV1Y5kMY9ELd",
+     "length": "08:16",
+     "coach": "大G羽毛球"
+    },
+    {
+     "bvid": "BV1ZHhRzyE16",
+     "title": "双打接杀教学！金钟罩铁布衫式防守怎是么练成的？！这几个细节很重要！",
+     "url": "https://www.bilibili.com/video/BV1ZHhRzyE16",
+     "length": "22:51",
+     "coach": "大G羽毛球"
+    },
+    {
+     "bvid": "BV1idUjBfELZ",
+     "title": "接杀【分球反攻】技术！双打混双如何轻松防住重炮且立即反攻转主动！【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1idUjBfELZ",
+     "length": "14:55",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1EEga62EMt",
+     "title": "【陶菲克被动反手低点平抽球】不再害怕对手快推你反手【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1EEga62EMt",
+     "length": "15:00",
+     "coach": "李宇轩教练"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d41",
+     "cat": "defense",
+     "name": "接杀防守",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "12 分钟",
+     "sets": "4 组 × 15 个",
+     "purpose": "练接杀回后场。",
+     "steps": [
+      "搭档杀球",
+      "拍头抬起，挡斜线/抽后场",
+      "回中心"
+     ],
+     "cue": "拍头抬起，重心下沉",
+     "mistake": "拍头低、站直"
+    },
+    {
+     "id": "d42",
+     "cat": "defense",
+     "name": "平抽挡",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "4 组 × 30 秒",
+     "purpose": "练平抽连续和变线。",
+     "steps": [
+      "两人中场平抽",
+      "拍面稳定，小动作",
+      "连续 30 秒不失误"
+     ],
+     "cue": "借力打力",
+     "mistake": "大动作、手腕甩"
+    },
+    {
+     "id": "d43",
+     "cat": "defense",
+     "name": "接杀变线",
+     "mode": "搭档",
+     "level": 3,
+     "duration": "8 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "练接杀挡斜线/直线变化。",
+     "steps": [
+      "搭档杀直线",
+      "你挡斜线 5 个",
+      "再挡直线 5 个"
+     ],
+     "cue": "看对手站位变线",
+     "mistake": "只挡一条线"
+    },
+    {
+     "id": "d44",
+     "cat": "defense",
+     "name": "防守反击",
+     "mode": "搭档",
+     "level": 3,
+     "duration": "10 分钟",
+     "sets": "3 组 × 10 分",
+     "purpose": "练防守后由守转攻。",
+     "steps": [
+      "搭档进攻，你防守",
+      "防守到位后找机会反抽",
+      "计分"
+     ],
+     "cue": "先防住，再反击",
+     "mistake": "防守后不回位"
+    },
+    {
+     "id": "d45",
+     "cat": "defense",
+     "name": "中场抽球",
+     "mode": "多球",
+     "level": 2,
+     "duration": "8 分钟",
+     "sets": "3 组 × 20 个",
+     "purpose": "练中场抽球发力。",
+     "steps": [
+      "搭档喂中场球",
+      "小动作抽回",
+      "落点打深"
+     ],
+     "cue": "小动作，打深",
+     "mistake": "抡大臂"
+    }
+   ]
+  },
+  {
+   "id": "doubles",
+   "name": "双打",
+   "icon": "👥",
+   "tagline": "发接发、轮转、封网，别抢别漏",
+   "goal": "掌握双打发接发、前后站位、轮转、封网和防守分球。",
+   "keyPoints": [
+    "发球低平，落点贴线",
+    "接发抢高点，能下压就下压",
+    "进攻前后站位，防守平行站位",
+    "谁上网谁封网，后场补位",
+    "多沟通，别抢球"
+   ],
+   "errors": [
+    "两人都站后场",
+    "抢球/漏球",
+    "轮转慢",
+    "发球太高",
+    "防守站死"
+   ],
+   "cues": [
+    "前场封、后场攻",
+    "谁上网谁封网",
+    "防守平行，进攻前后"
+   ],
+   "checks": [
+    "双打发球 20 个 14 个低平",
+    "轮转不抢球",
+    "封网不漏",
+    "接杀能分球"
+   ],
+   "videoIds": [
+    "BV1qjHPzCENS",
+    "BV1U1421973Z",
+    "BV1fN41147bd",
+    "BV1h5411L7qq",
+    "BV1idUjBfELZ"
+   ],
+   "videos": [
+    {
+     "bvid": "BV1qjHPzCENS",
+     "title": "双打和混双【轮转/跑位】到底怎么做？目的是什么？来学学顶尖球员的秘诀【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1qjHPzCENS",
+     "length": "17:36",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1U1421973Z",
+     "title": "史上最细双打轮转教学！神秘网红客串！",
+     "url": "https://www.bilibili.com/video/BV1U1421973Z",
+     "length": "20:48",
+     "coach": "大G羽毛球"
+    },
+    {
+     "bvid": "BV1fN41147bd",
+     "title": "双打中没有封网意识，不会轮转怎么办？刘辉教练解析底层逻辑",
+     "url": "https://www.bilibili.com/video/BV1fN41147bd",
+     "length": "08:53",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1h5411L7qq",
+     "title": "双打接发教学。如何一直保持主动，就算对方发的再好的球，都可以下压，可以一拍限制对方回球，如何打不同的高水平技术等",
+     "url": "https://www.bilibili.com/video/BV1h5411L7qq",
+     "length": "15:56",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1idUjBfELZ",
+     "title": "接杀【分球反攻】技术！双打混双如何轻松防住重炮且立即反攻转主动！【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1idUjBfELZ",
+     "length": "14:55",
+     "coach": "李宇轩教练"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d46",
+     "cat": "doubles",
+     "name": "双打发接发",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "12 分钟",
+     "sets": "4 组 × 10 分",
+     "purpose": "练发球和接发前四拍。",
+     "steps": [
+      "只打前四拍",
+      "发球低平，接发下压",
+      "记录主动/被动"
+     ],
+     "cue": "前四拍决定主动",
+     "mistake": "发球高、接发软"
+    },
+    {
+     "id": "d47",
+     "cat": "doubles",
+     "name": "前后站位",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "10 分钟",
+     "sets": "3 组 × 10 分",
+     "purpose": "练进攻前后站位。",
+     "steps": [
+      "后场杀/吊，前场封网",
+      "前场不要退",
+      "后场补位"
+     ],
+     "cue": "前场封、后场攻",
+     "mistake": "两人都站后场"
+    },
+    {
+     "id": "d48",
+     "cat": "doubles",
+     "name": "轮转",
+     "mode": "搭档",
+     "level": 3,
+     "duration": "10 分钟",
+     "sets": "3 组 × 10 分",
+     "purpose": "练攻防转换轮转。",
+     "steps": [
+      "进攻时前后站位",
+      "防守时平行站位",
+      "转换时补位"
+     ],
+     "cue": "谁上网谁封网",
+     "mistake": "抢球/漏球"
+    },
+    {
+     "id": "d49",
+     "cat": "doubles",
+     "name": "接杀分球",
+     "mode": "搭档",
+     "level": 3,
+     "duration": "10 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "练双打接杀分球反攻。",
+     "steps": [
+      "搭档杀球",
+      "你挡斜线/分球",
+      "立刻准备下一拍"
+     ],
+     "cue": "挡斜线，分球反攻",
+     "mistake": "只挡直线"
+    },
+    {
+     "id": "d50",
+     "cat": "doubles",
+     "name": "双打计分",
+     "mode": "搭档",
+     "level": 3,
+     "duration": "15 分钟",
+     "sets": "3 局 × 11 分",
+     "purpose": "在实战中练轮转和沟通。",
+     "steps": [
+      "正式双打计分",
+      "每局记录抢球/漏球",
+      "赛后复盘"
+     ],
+     "cue": "多沟通，别抢球",
+     "mistake": "不沟通、站死"
+    }
+   ]
+  },
+  {
+   "id": "singles",
+   "name": "单打",
+   "icon": "🏸",
+   "tagline": "先调动，再突击，每一拍都有目的",
+   "goal": "建立拉吊突击、四方球、软压和回中意识，减少无谓失误。",
+   "keyPoints": [
+    "先拉吊四方球，把对手调动起来",
+    "有机会再突击，不要每拍重杀",
+    "软压/轻杀可以限制对手进攻",
+    "击球后回中，但根据回球质量调整",
+    "观察对手站位，打空档"
+   ],
+   "errors": [
+    "一味重杀，失误多",
+    "不回中",
+    "球路单一",
+    "被压底线，越打越被动",
+    "没有目的性"
+   ],
+   "cues": [
+    "先调动，再突击",
+    "打四方，不打死角",
+    "每一拍都有目的"
+   ],
+   "checks": [
+    "连续拉吊 10 拍不失误",
+    "能说出每拍目的",
+    "11 分比赛失误率下降",
+    "能使用软压"
+   ],
+   "videoIds": [
+    "BV1xRvKzYE3x",
+    "BV1Zw4m1k72d",
+    "BV1v34y1c7Y9",
+    "BV1q2DNYyEia",
+    "BV1T87Ez4ELj"
+   ],
+   "videos": [
+    {
+     "bvid": "BV1xRvKzYE3x",
+     "title": "打球套路很单一，没有球路，没有打球意识，怎么办？怎么加强意识，怎么加强套路？【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1xRvKzYE3x",
+     "length": "15:00",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1Zw4m1k72d",
+     "title": "羽毛球单打拉吊突击打法教学！两种练习方法！单打必学球路！",
+     "url": "https://www.bilibili.com/video/BV1Zw4m1k72d",
+     "length": "07:19",
+     "coach": "大G羽毛球"
+    },
+    {
+     "bvid": "BV1v34y1c7Y9",
+     "title": "不看错过十个亿的球商提高课，黄金位置，白银位置和黑铁位置？刘辉教练三个位置理论 强无敌",
+     "url": "https://www.bilibili.com/video/BV1v34y1c7Y9",
+     "length": "07:24",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1q2DNYyEia",
+     "title": "什么是软压？什么时候应该软压？能够帮你在单打中偷懒的软压技术，帮助你单打进阶",
+     "url": "https://www.bilibili.com/video/BV1q2DNYyEia",
+     "length": "13:00",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1T87Ez4ELj",
+     "title": "一直被对手压底线怎么办？越打越被动！学学如何用软压/轻杀限制对手打底线球，并且反压【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1T87Ez4ELj",
+     "length": "14:52",
+     "coach": "李宇轩教练"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d51",
+     "cat": "singles",
+     "name": "四方球",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "12 分钟",
+     "sets": "4 组 × 20 拍",
+     "purpose": "练四个角落点。",
+     "steps": [
+      "固定打四个角",
+      "每拍回中心",
+      "连续 10 拍不失误"
+     ],
+     "cue": "打四方，不打死角",
+     "mistake": "落点不准、不回中"
+    },
+    {
+     "id": "d52",
+     "cat": "singles",
+     "name": "拉吊突击",
+     "mode": "搭档",
+     "level": 3,
+     "duration": "10 分钟",
+     "sets": "3 组 × 10 分",
+     "purpose": "练先拉吊再突击。",
+     "steps": [
+      "先拉吊 3–4 拍",
+      "出现机会再杀/劈",
+      "计分"
+     ],
+     "cue": "先调动，再突击",
+     "mistake": "每拍都想杀"
+    },
+    {
+     "id": "d53",
+     "cat": "singles",
+     "name": "软压",
+     "mode": "搭档",
+     "level": 2,
+     "duration": "8 分钟",
+     "sets": "3 组 × 15 个",
+     "purpose": "练软压限制对手。",
+     "steps": [
+      "轻杀/软压打底线",
+      "落点深，不出界",
+      "准备下一拍"
+     ],
+     "cue": "软压打深，不发力",
+     "mistake": "软压过高"
+    },
+    {
+     "id": "d54",
+     "cat": "singles",
+     "name": "回中练习",
+     "mode": "多球",
+     "level": 1,
+     "duration": "8 分钟",
+     "sets": "3 组 × 10 个",
+     "purpose": "练击球后回中。",
+     "steps": [
+      "搭档喂四个角",
+      "击球后必须回中心",
+      "连续 10 个"
+     ],
+     "cue": "打完就回中",
+     "mistake": "站着看球"
+    },
+    {
+     "id": "d55",
+     "cat": "singles",
+     "name": "单打计分",
+     "mode": "搭档",
+     "level": 3,
+     "duration": "15 分钟",
+     "sets": "2 局 × 11 分",
+     "purpose": "在实战中执行球路。",
+     "steps": [
+      "正式单打计分",
+      "每局设定一个战术目标",
+      "赛后复盘"
+     ],
+     "cue": "每一拍都有目的",
+     "mistake": "没有计划、乱打"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "name": "体能与防伤",
+   "icon": "💪",
+   "tagline": "能长期训练，才是最大的天赋",
+   "goal": "建立热身、力量、拉伸和疼痛管理习惯，支撑全年训练。",
+   "keyPoints": [
+    "每次训练前 8–10 分钟动态热身",
+    "每周 2 次肩袖、核心、下肢力量",
+    "落地屈膝缓冲，别直腿",
+    "训练后拉伸肩、胸、髋、小腿",
+    "疼痛超过 1 周要看医生"
+   ],
+   "errors": [
+    "不热身直接上场",
+    "只打球不练力量",
+    "疼痛硬撑",
+    "忽略肩袖训练",
+    "训练后不拉伸"
+   ],
+   "cues": [
+    "先激活，再上场",
+    "力量练臀腿，不练大胸",
+    "疼就减量"
+   ],
+   "checks": [
+    "训练前能完成热身",
+    "每周 2 次力量",
+    "肩膝无持续疼痛",
+    "知道疼痛时减量"
+   ],
+   "videoIds": [
+    "BV1iQ4y1q7Ja",
+    "BV12t4y1e7L4",
+    "BV1aS9EBgEA9",
+    "BV1TM411H7LP"
+   ],
+   "videos": [
+    {
+     "bvid": "BV1iQ4y1q7Ja",
+     "title": "打羽球怎么准备活动？你们一直要求拉伸放松，避开受伤的视频到了！吊球网课上架！【李宇轩教练】",
+     "url": "https://www.bilibili.com/video/BV1iQ4y1q7Ja",
+     "length": "32:15",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV12t4y1e7L4",
+     "title": "羽毛球改怎么练力量，为什么和健身不一样呢？爆发力和耐力怎么练？",
+     "url": "https://www.bilibili.com/video/BV12t4y1e7L4",
+     "length": "29:23",
+     "coach": "李宇轩教练"
+    },
+    {
+     "bvid": "BV1aS9EBgEA9",
+     "title": "打球肌肉，手腕，肘，肩膀，膝盖脚踝疼什么原因？如何康复？刘辉教练告诉你",
+     "url": "https://www.bilibili.com/video/BV1aS9EBgEA9",
+     "length": "10:12",
+     "coach": "石宇奇头号铁粉_吃土"
+    },
+    {
+     "bvid": "BV1TM411H7LP",
+     "title": "刘辉教练教你能远离一切伤病的正确挥拍",
+     "url": "https://www.bilibili.com/video/BV1TM411H7LP",
+     "length": "14:33",
+     "coach": "石宇奇头号铁粉_吃土"
+    }
+   ],
+   "drills": [
+    {
+     "id": "d56",
+     "cat": "fitness",
+     "name": "动态热身",
+     "mode": "单人",
+     "level": 1,
+     "duration": "10 分钟",
+     "sets": "1 轮",
+     "purpose": "激活肩、髋、踝，降低受伤风险。",
+     "steps": [
+      "慢跑/跳绳 3 分钟",
+      "肩绕环、弓步转体、侧弓步",
+      "踝激活、提踵"
+     ],
+     "cue": "先激活，再上场",
+     "mistake": "不热身直接打"
+    },
+    {
+     "id": "d57",
+     "cat": "fitness",
+     "name": "肩袖训练",
+     "mode": "单人",
+     "level": 1,
+     "duration": "8 分钟",
+     "sets": "3 组 × 15 次",
+     "purpose": "强化肩袖，预防肩痛。",
+     "steps": [
+      "弹力带外旋",
+      "弹力带内旋",
+      "俯身 Y/T 字"
+     ],
+     "cue": "小重量，慢控制",
+     "mistake": "重量太大、动作快"
+    },
+    {
+     "id": "d58",
+     "cat": "fitness",
+     "name": "下肢力量",
+     "mode": "单人",
+     "level": 1,
+     "duration": "10 分钟",
+     "sets": "3 组 × 12 次",
+     "purpose": "强化臀腿，支撑步伐和跳杀。",
+     "steps": [
+      "深蹲",
+      "弓步",
+      "臀桥"
+     ],
+     "cue": "膝盖对脚尖",
+     "mistake": "膝盖内扣"
+    },
+    {
+     "id": "d59",
+     "cat": "fitness",
+     "name": "核心训练",
+     "mode": "单人",
+     "level": 1,
+     "duration": "8 分钟",
+     "sets": "3 组 × 30 秒",
+     "purpose": "强化核心，稳定杀球和转身。",
+     "steps": [
+      "平板支撑",
+      "侧平板",
+      "死虫"
+     ],
+     "cue": "腰背平直，不塌腰",
+     "mistake": "塌腰、憋气"
+    },
+    {
+     "id": "d60",
+     "cat": "fitness",
+     "name": "拉伸放松",
+     "mode": "单人",
+     "level": 1,
+     "duration": "8 分钟",
+     "sets": "1 轮",
+     "purpose": "训练后放松肩、胸、髋、小腿。",
+     "steps": [
+      "肩前侧拉伸",
+      "髋屈肌拉伸",
+      "小腿拉伸"
+     ],
+     "cue": "慢拉，不弹震",
+     "mistake": "拉太猛、弹震"
+    }
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "id": "d01",
+   "cat": "grip",
+   "name": "握拍切换",
+   "mode": "单人",
+   "level": 1,
+   "duration": "5 分钟",
+   "sets": "3 组 × 20 次",
+   "purpose": "建立正反手握拍切换的肌肉记忆。",
+   "steps": [
+    "正手握拍，虎口对窄边",
+    "手指松开，转到反手握拍，拇指顶宽面",
+    "再转回正手，速度由慢到快"
+   ],
+   "cue": "松—转—紧",
+   "mistake": "握拍太紧，转换卡顿"
+  },
+  {
+   "id": "d02",
+   "cat": "grip",
+   "name": "对镜空挥",
+   "mode": "单人",
+   "level": 1,
+   "duration": "8 分钟",
+   "sets": "3 组 × 20 次",
+   "purpose": "检查架拍、抬肘、内旋、随挥。",
+   "steps": [
+    "侧身架拍，拍头立起",
+    "抬肘，前臂内旋，慢动作挥到左下方",
+    "对镜检查肘高度和拍面"
+   ],
+   "cue": "肘先走，手后到",
+   "mistake": "掉肘、只用手臂"
+  },
+  {
+   "id": "d03",
+   "cat": "grip",
+   "name": "无球蹬转",
+   "mode": "单人",
+   "level": 1,
+   "duration": "6 分钟",
+   "sets": "3 组 × 15 次",
+   "purpose": "体会蹬地—转髋—转肩的力量传导。",
+   "steps": [
+    "双脚与肩同宽，右脚后撤",
+    "蹬右脚，转髋转肩，非持拍手指向前方",
+    "回到准备姿势，重复"
+   ],
+   "cue": "脚—髋—肩—手",
+   "mistake": "只转肩不蹬地"
+  },
+  {
+   "id": "d04",
+   "cat": "grip",
+   "name": "毛巾鞭打",
+   "mode": "单人",
+   "level": 1,
+   "duration": "5 分钟",
+   "sets": "3 组 × 15 次",
+   "purpose": "用毛巾体会鞭打和放松加速。",
+   "steps": [
+    "拿一条毛巾，像握拍一样握住一端",
+    "慢速抬起，突然加速向下甩",
+    "听毛巾的“啪”声"
+   ],
+   "cue": "放松加速，不要全程用力",
+   "mistake": "手臂僵硬，没有加速"
+  },
+  {
+   "id": "d05",
+   "cat": "grip",
+   "name": "握力松紧",
+   "mode": "单人",
+   "level": 1,
+   "duration": "4 分钟",
+   "sets": "3 组 × 20 次",
+   "purpose": "练习击球瞬间抓紧、平时放松。",
+   "steps": [
+    "握拍放松，手指几乎不发力",
+    "想象击球瞬间，手指突然抓紧",
+    "保持 1 秒，再放松"
+   ],
+   "cue": "松—紧—松",
+   "mistake": "全程紧握"
+  },
+  {
+   "id": "d06",
+   "cat": "clear",
+   "name": "高远多球",
+   "mode": "教练/搭档",
+   "level": 1,
+   "duration": "12 分钟",
+   "sets": "4 组 × 15 个",
+   "purpose": "建立稳定高远球动作。",
+   "steps": [
+    "搭档发高远球到你后场",
+    "侧身退步，抢高点击球",
+    "目标落到双打后场线内"
+   ],
+   "cue": "侧身、抬肘、找高点",
+   "mistake": "击球点低、只用手臂"
+  },
+  {
+   "id": "d07",
+   "cat": "clear",
+   "name": "高远对拉",
+   "mode": "搭档",
+   "level": 1,
+   "duration": "10 分钟",
+   "sets": "3 组 × 10 分钟",
+   "purpose": "在回合中稳定高远球。",
+   "steps": [
+    "两人半场对拉高远",
+    "每拍回中心",
+    "目标连续 10 拍不失误"
+   ],
+   "cue": "打完就回中",
+   "mistake": "站着看球、不回动"
+  },
+  {
+   "id": "d08",
+   "cat": "clear",
+   "name": "高远+回动",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "3 组 × 10 个",
+   "purpose": "把高远球和回动连起来。",
+   "steps": [
+    "搭档喂后场两点",
+    "你移动击球后回中心",
+    "连续 10 个不休息"
+   ],
+   "cue": "击球—回中—再启动",
+   "mistake": "回动慢、拖步"
+  },
+  {
+   "id": "d09",
+   "cat": "clear",
+   "name": "发高远+第三拍",
+   "mode": "搭档",
+   "level": 1,
+   "duration": "10 分钟",
+   "sets": "3 组 × 20 个",
+   "purpose": "发球后立刻准备第三拍。",
+   "steps": [
+    "正手发高远",
+    "发完立刻进入防守准备",
+    "搭档回高远，你打第三拍"
+   ],
+   "cue": "发球即主动",
+   "mistake": "发完站着看"
+  },
+  {
+   "id": "d10",
+   "cat": "clear",
+   "name": "高远定点",
+   "mode": "教练/多球",
+   "level": 1,
+   "duration": "8 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "固定击球点和拍面。",
+   "steps": [
+    "搭档连续喂同一落点",
+    "你只打直线高远",
+    "每次击球后检查拍面"
+   ],
+   "cue": "拍面正，打到后场",
+   "mistake": "拍面切球"
+  },
+  {
+   "id": "d11",
+   "cat": "smash",
+   "name": "原地杀球",
+   "mode": "教练/搭档",
+   "level": 1,
+   "duration": "12 分钟",
+   "sets": "4 组 × 15 个",
+   "purpose": "建立原地杀球的下压感。",
+   "steps": [
+    "搭档喂中场高球",
+    "侧身架拍，抢高点下压",
+    "目标过网下压"
+   ],
+   "cue": "高点、前点、下压",
+   "mistake": "击球点后、拍面平"
+  },
+  {
+   "id": "d12",
+   "cat": "smash",
+   "name": "点杀",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "8 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "练小动作、快出手。",
+   "steps": [
+    "架拍后不拉大臂",
+    "手腕手指快速下压",
+    "落点打对方肩部/空档"
+   ],
+   "cue": "小动作，快出手",
+   "mistake": "动作太大，被预判"
+  },
+  {
+   "id": "d13",
+   "cat": "smash",
+   "name": "杀上网",
+   "mode": "教练/多球",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "3 组 × 10 个",
+   "purpose": "杀球后衔接上网。",
+   "steps": [
+    "杀直线",
+    "立刻上网封网/放网",
+    "回中心"
+   ],
+   "cue": "杀完就上网",
+   "mistake": "杀完站着看"
+  },
+  {
+   "id": "d14",
+   "cat": "smash",
+   "name": "跳杀起跳",
+   "mode": "单人/多球",
+   "level": 3,
+   "duration": "8 分钟",
+   "sets": "3 组 × 8 个",
+   "purpose": "练起跳时机和落地缓冲。",
+   "steps": [
+    "先无球起跳，练摆臂和落地",
+    "再跳杀多球",
+    "落地屈膝，立刻回中"
+   ],
+   "cue": "先起跳，再挥拍",
+   "mistake": "起跳太早、落地直腿"
+  },
+  {
+   "id": "d15",
+   "cat": "smash",
+   "name": "杀球落点",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "8 分钟",
+   "sets": "3 组 × 10 个",
+   "purpose": "练直线/斜线变化。",
+   "steps": [
+    "搭档喂球，你杀直线 5 个",
+    "再杀斜线 5 个",
+    "目标打到边线附近"
+   ],
+   "cue": "看空档，变线路",
+   "mistake": "只杀一条线"
+  },
+  {
+   "id": "d16",
+   "cat": "drop",
+   "name": "劈吊多球",
+   "mode": "教练/搭档",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "4 组 × 15 个",
+   "purpose": "建立劈吊切击感。",
+   "steps": [
+    "动作像高远/杀球",
+    "拍面切击球托侧面",
+    "目标贴网"
+   ],
+   "cue": "切球托，不切羽毛",
+   "mistake": "推球、吊太高"
+  },
+  {
+   "id": "d17",
+   "cat": "drop",
+   "name": "滑板吊球",
+   "mode": "搭档",
+   "level": 3,
+   "duration": "10 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "练滑板吊球的隐蔽性。",
+   "steps": [
+    "架拍后拍面从后向前滑切",
+    "手腕放松，动作小而快",
+    "目标贴网"
+   ],
+   "cue": "滑，不是推",
+   "mistake": "动作太大、提前减速"
+  },
+  {
+   "id": "d18",
+   "cat": "drop",
+   "name": "收吊",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "8 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "练省力、隐蔽的收吊。",
+   "steps": [
+    "动作与杀球一致",
+    "击球瞬间收力，切击球托",
+    "目标贴网"
+   ],
+   "cue": "动作大，出手轻",
+   "mistake": "收力太早，被识破"
+  },
+  {
+   "id": "d19",
+   "cat": "drop",
+   "name": "杀吊结合",
+   "mode": "教练/多球",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "3 组 × 10 组",
+   "purpose": "让对手无法判断杀还是吊。",
+   "steps": [
+    "杀一拍，吊一拍",
+    "动作保持一致",
+    "落点一深一浅"
+   ],
+   "cue": "同一个动作，两种结果",
+   "mistake": "吊球动作变慢"
+  },
+  {
+   "id": "d20",
+   "cat": "drop",
+   "name": "吊上网",
+   "mode": "搭档",
+   "level": 1,
+   "duration": "8 分钟",
+   "sets": "3 组 × 10 个",
+   "purpose": "吊球后衔接上网。",
+   "steps": [
+    "吊直线",
+    "立刻上网准备封网",
+    "回中心"
+   ],
+   "cue": "吊完就上网",
+   "mistake": "吊完站着看"
+  },
+  {
+   "id": "d21",
+   "cat": "net",
+   "name": "放网",
+   "mode": "搭档",
+   "level": 1,
+   "duration": "10 分钟",
+   "sets": "4 组 × 20 个",
+   "purpose": "练拍面控制和贴网。",
+   "steps": [
+    "搭档喂网前球",
+    "跨步，拍头抬起",
+    "轻碰球托，过网即下坠"
+   ],
+   "cue": "拍头高于手腕",
+   "mistake": "拍头低、伸手够球"
+  },
+  {
+   "id": "d22",
+   "cat": "net",
+   "name": "搓球",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "4 组 × 20 个",
+   "purpose": "练旋转和贴网。",
+   "steps": [
+    "拍面斜切球托底部",
+    "手指快速捻动",
+    "目标过网即下坠"
+   ],
+   "cue": "小动作，快捻动",
+   "mistake": "动作大、球过高"
+  },
+  {
+   "id": "d23",
+   "cat": "net",
+   "name": "挑球",
+   "mode": "搭档",
+   "level": 1,
+   "duration": "10 分钟",
+   "sets": "4 组 × 20 个",
+   "purpose": "练挑球到位。",
+   "steps": [
+    "跨步到网前",
+    "拍面向上，短促发力",
+    "目标到底线"
+   ],
+   "cue": "又高又远",
+   "mistake": "只挑高不挑远"
+  },
+  {
+   "id": "d24",
+   "cat": "net",
+   "name": "勾球",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "8 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "练勾对角和隐蔽性。",
+   "steps": [
+    "拍头抬起，动作小",
+    "手腕手指带球过网",
+    "目标过中线后下坠"
+   ],
+   "cue": "带过去，不是打过去",
+   "mistake": "动作大、球过高"
+  },
+  {
+   "id": "d25",
+   "cat": "net",
+   "name": "封网",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "8 分钟",
+   "sets": "3 组 × 20 个",
+   "purpose": "练封网反应和拍头高度。",
+   "steps": [
+    "搭档喂网前平球",
+    "拍头抬起，小动作下压",
+    "回位准备下一拍"
+   ],
+   "cue": "拍头抬起，别漏",
+   "mistake": "拍头低、反应慢"
+  },
+  {
+   "id": "d26",
+   "cat": "backhand",
+   "name": "反手空挥",
+   "mode": "单人",
+   "level": 1,
+   "duration": "8 分钟",
+   "sets": "3 组 × 20 次",
+   "purpose": "建立反手握拍和肘先出。",
+   "steps": [
+    "反手握拍，拇指顶宽面",
+    "侧身背对球网，肘先出",
+    "前臂旋转，随挥"
+   ],
+   "cue": "拇指顶，肘先出",
+   "mistake": "正手握拍、肘不抬"
+  },
+  {
+   "id": "d27",
+   "cat": "backhand",
+   "name": "反手高远多球",
+   "mode": "教练/搭档",
+   "level": 2,
+   "duration": "12 分钟",
+   "sets": "4 组 × 15 个",
+   "purpose": "练反手高远到位。",
+   "steps": [
+    "搭档喂反手后场",
+    "侧身，抢高点",
+    "目标到后场"
+   ],
+   "cue": "背对球网，拍面朝上",
+   "mistake": "击球点低、只用手腕"
+  },
+  {
+   "id": "d28",
+   "cat": "backhand",
+   "name": "反手过渡",
+   "mode": "搭档",
+   "level": 1,
+   "duration": "10 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "练直线/斜线过渡。",
+   "steps": [
+    "搭档喂反手区",
+    "先过渡直线 5 个",
+    "再过渡斜线 5 个"
+   ],
+   "cue": "先过渡，再高远",
+   "mistake": "一上来就想发力"
+  },
+  {
+   "id": "d29",
+   "cat": "backhand",
+   "name": "反手抽球",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "3 组 × 20 个",
+   "purpose": "练反手抽球和变线。",
+   "steps": [
+    "搭档平抽到你反手",
+    "小动作抽回",
+    "连续 10 拍"
+   ],
+   "cue": "小动作，借力",
+   "mistake": "大动作、手腕甩"
+  },
+  {
+   "id": "d30",
+   "cat": "backhand",
+   "name": "反手被动",
+   "mode": "教练/多球",
+   "level": 3,
+   "duration": "8 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "练被动时先过渡再回中。",
+   "steps": [
+    "搭档喂反手底线",
+    "你顶高远/过渡",
+    "立刻回中"
+   ],
+   "cue": "先顶起来，再回中",
+   "mistake": "想一拍打死"
+  },
+  {
+   "id": "d31",
+   "cat": "footwork",
+   "name": "六点步伐",
+   "mode": "单人",
+   "level": 1,
+   "duration": "8 分钟",
+   "sets": "3 组 × 6 点",
+   "purpose": "建立六点方向步伐。",
+   "steps": [
+    "从中心出发，依次到六个点",
+    "最后一步跨大，回中心",
+    "保持低重心"
+   ],
+   "cue": "启动—跨步—回中",
+   "mistake": "步伐碎、重心高"
+  },
+  {
+   "id": "d32",
+   "cat": "footwork",
+   "name": "启动反应",
+   "mode": "搭档",
+   "level": 1,
+   "duration": "6 分钟",
+   "sets": "3 组 × 15 次",
+   "purpose": "练对方击球瞬间启动。",
+   "steps": [
+    "搭档随机指向一个方向",
+    "你在搭档出手瞬间启动",
+    "跑 2 步回中心"
+   ],
+   "cue": "对方击球，我启动",
+   "mistake": "提前跳、站死"
+  },
+  {
+   "id": "d33",
+   "cat": "footwork",
+   "name": "后场两点后退",
+   "mode": "多球",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "4 组 × 10 次",
+   "purpose": "练后场后退和侧身。",
+   "steps": [
+    "搭档喂正手/头顶后场",
+    "侧身后退，击球",
+    "回中心"
+   ],
+   "cue": "侧身退，不要背对",
+   "mistake": "后退慢、正对球网"
+  },
+  {
+   "id": "d34",
+   "cat": "footwork",
+   "name": "接吊上网",
+   "mode": "多球",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "3 组 × 10 次",
+   "purpose": "练接吊最后一步跨步。",
+   "steps": [
+    "搭档吊网前",
+    "启动上网，最后一步跨大",
+    "放网/挑球后回中"
+   ],
+   "cue": "最后一步跨出去",
+   "mistake": "差半步、伸手够"
+  },
+  {
+   "id": "d35",
+   "cat": "footwork",
+   "name": "全场四点",
+   "mode": "多球",
+   "level": 3,
+   "duration": "12 分钟",
+   "sets": "3 组 × 10 个",
+   "purpose": "练全场连贯。",
+   "steps": [
+    "搭档随机喂四个角",
+    "移动击球，回中心",
+    "保持节奏"
+   ],
+   "cue": "打完就回中",
+   "mistake": "回动慢、动作变形"
+  },
+  {
+   "id": "d36",
+   "cat": "serve",
+   "name": "正手发高远",
+   "mode": "单人/搭档",
+   "level": 1,
+   "duration": "10 分钟",
+   "sets": "3 组 × 20 个",
+   "purpose": "练发球又高又远。",
+   "steps": [
+    "侧身站位，抛球稳定",
+    "击球点在身体右前方",
+    "目标到底线"
+   ],
+   "cue": "又高又远",
+   "mistake": "发球过高/下网"
+  },
+  {
+   "id": "d37",
+   "cat": "serve",
+   "name": "双打发小球",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "4 组 × 20 个",
+   "purpose": "练低平发球和落点。",
+   "steps": [
+    "反手发球，拍面稳定",
+    "过网高度低",
+    "落点贴前发球线"
+   ],
+   "cue": "低平过网，落点贴线",
+   "mistake": "发球太高"
+  },
+  {
+   "id": "d38",
+   "cat": "serve",
+   "name": "接发下压",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "练接发抢高点下压。",
+   "steps": [
+    "站位靠前，拍头抬起",
+    "抢高点推腰/下压",
+    "立刻准备第三拍"
+   ],
+   "cue": "接发抢高点",
+   "mistake": "站太死、回球过高"
+  },
+  {
+   "id": "d39",
+   "cat": "serve",
+   "name": "接发推腰",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "8 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "练推腰落点。",
+   "steps": [
+    "接发推对方中路/腰部",
+    "落点过中场",
+    "准备封网"
+   ],
+   "cue": "推腰，不推高",
+   "mistake": "推球过高"
+  },
+  {
+   "id": "d40",
+   "cat": "serve",
+   "name": "发接发计分",
+   "mode": "搭档",
+   "level": 3,
+   "duration": "10 分钟",
+   "sets": "3 组 × 10 分",
+   "purpose": "在压力下练发接发。",
+   "steps": [
+    "只打前四拍",
+    "发球方得分/接发方得分",
+    "记录失误原因"
+   ],
+   "cue": "前四拍决定主动",
+   "mistake": "发完不看、接发保守"
+  },
+  {
+   "id": "d41",
+   "cat": "defense",
+   "name": "接杀防守",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "12 分钟",
+   "sets": "4 组 × 15 个",
+   "purpose": "练接杀回后场。",
+   "steps": [
+    "搭档杀球",
+    "拍头抬起，挡斜线/抽后场",
+    "回中心"
+   ],
+   "cue": "拍头抬起，重心下沉",
+   "mistake": "拍头低、站直"
+  },
+  {
+   "id": "d42",
+   "cat": "defense",
+   "name": "平抽挡",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "4 组 × 30 秒",
+   "purpose": "练平抽连续和变线。",
+   "steps": [
+    "两人中场平抽",
+    "拍面稳定，小动作",
+    "连续 30 秒不失误"
+   ],
+   "cue": "借力打力",
+   "mistake": "大动作、手腕甩"
+  },
+  {
+   "id": "d43",
+   "cat": "defense",
+   "name": "接杀变线",
+   "mode": "搭档",
+   "level": 3,
+   "duration": "8 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "练接杀挡斜线/直线变化。",
+   "steps": [
+    "搭档杀直线",
+    "你挡斜线 5 个",
+    "再挡直线 5 个"
+   ],
+   "cue": "看对手站位变线",
+   "mistake": "只挡一条线"
+  },
+  {
+   "id": "d44",
+   "cat": "defense",
+   "name": "防守反击",
+   "mode": "搭档",
+   "level": 3,
+   "duration": "10 分钟",
+   "sets": "3 组 × 10 分",
+   "purpose": "练防守后由守转攻。",
+   "steps": [
+    "搭档进攻，你防守",
+    "防守到位后找机会反抽",
+    "计分"
+   ],
+   "cue": "先防住，再反击",
+   "mistake": "防守后不回位"
+  },
+  {
+   "id": "d45",
+   "cat": "defense",
+   "name": "中场抽球",
+   "mode": "多球",
+   "level": 2,
+   "duration": "8 分钟",
+   "sets": "3 组 × 20 个",
+   "purpose": "练中场抽球发力。",
+   "steps": [
+    "搭档喂中场球",
+    "小动作抽回",
+    "落点打深"
+   ],
+   "cue": "小动作，打深",
+   "mistake": "抡大臂"
+  },
+  {
+   "id": "d46",
+   "cat": "doubles",
+   "name": "双打发接发",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "12 分钟",
+   "sets": "4 组 × 10 分",
+   "purpose": "练发球和接发前四拍。",
+   "steps": [
+    "只打前四拍",
+    "发球低平，接发下压",
+    "记录主动/被动"
+   ],
+   "cue": "前四拍决定主动",
+   "mistake": "发球高、接发软"
+  },
+  {
+   "id": "d47",
+   "cat": "doubles",
+   "name": "前后站位",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "10 分钟",
+   "sets": "3 组 × 10 分",
+   "purpose": "练进攻前后站位。",
+   "steps": [
+    "后场杀/吊，前场封网",
+    "前场不要退",
+    "后场补位"
+   ],
+   "cue": "前场封、后场攻",
+   "mistake": "两人都站后场"
+  },
+  {
+   "id": "d48",
+   "cat": "doubles",
+   "name": "轮转",
+   "mode": "搭档",
+   "level": 3,
+   "duration": "10 分钟",
+   "sets": "3 组 × 10 分",
+   "purpose": "练攻防转换轮转。",
+   "steps": [
+    "进攻时前后站位",
+    "防守时平行站位",
+    "转换时补位"
+   ],
+   "cue": "谁上网谁封网",
+   "mistake": "抢球/漏球"
+  },
+  {
+   "id": "d49",
+   "cat": "doubles",
+   "name": "接杀分球",
+   "mode": "搭档",
+   "level": 3,
+   "duration": "10 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "练双打接杀分球反攻。",
+   "steps": [
+    "搭档杀球",
+    "你挡斜线/分球",
+    "立刻准备下一拍"
+   ],
+   "cue": "挡斜线，分球反攻",
+   "mistake": "只挡直线"
+  },
+  {
+   "id": "d50",
+   "cat": "doubles",
+   "name": "双打计分",
+   "mode": "搭档",
+   "level": 3,
+   "duration": "15 分钟",
+   "sets": "3 局 × 11 分",
+   "purpose": "在实战中练轮转和沟通。",
+   "steps": [
+    "正式双打计分",
+    "每局记录抢球/漏球",
+    "赛后复盘"
+   ],
+   "cue": "多沟通，别抢球",
+   "mistake": "不沟通、站死"
+  },
+  {
+   "id": "d51",
+   "cat": "singles",
+   "name": "四方球",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "12 分钟",
+   "sets": "4 组 × 20 拍",
+   "purpose": "练四个角落点。",
+   "steps": [
+    "固定打四个角",
+    "每拍回中心",
+    "连续 10 拍不失误"
+   ],
+   "cue": "打四方，不打死角",
+   "mistake": "落点不准、不回中"
+  },
+  {
+   "id": "d52",
+   "cat": "singles",
+   "name": "拉吊突击",
+   "mode": "搭档",
+   "level": 3,
+   "duration": "10 分钟",
+   "sets": "3 组 × 10 分",
+   "purpose": "练先拉吊再突击。",
+   "steps": [
+    "先拉吊 3–4 拍",
+    "出现机会再杀/劈",
+    "计分"
+   ],
+   "cue": "先调动，再突击",
+   "mistake": "每拍都想杀"
+  },
+  {
+   "id": "d53",
+   "cat": "singles",
+   "name": "软压",
+   "mode": "搭档",
+   "level": 2,
+   "duration": "8 分钟",
+   "sets": "3 组 × 15 个",
+   "purpose": "练软压限制对手。",
+   "steps": [
+    "轻杀/软压打底线",
+    "落点深，不出界",
+    "准备下一拍"
+   ],
+   "cue": "软压打深，不发力",
+   "mistake": "软压过高"
+  },
+  {
+   "id": "d54",
+   "cat": "singles",
+   "name": "回中练习",
+   "mode": "多球",
+   "level": 1,
+   "duration": "8 分钟",
+   "sets": "3 组 × 10 个",
+   "purpose": "练击球后回中。",
+   "steps": [
+    "搭档喂四个角",
+    "击球后必须回中心",
+    "连续 10 个"
+   ],
+   "cue": "打完就回中",
+   "mistake": "站着看球"
+  },
+  {
+   "id": "d55",
+   "cat": "singles",
+   "name": "单打计分",
+   "mode": "搭档",
+   "level": 3,
+   "duration": "15 分钟",
+   "sets": "2 局 × 11 分",
+   "purpose": "在实战中执行球路。",
+   "steps": [
+    "正式单打计分",
+    "每局设定一个战术目标",
+    "赛后复盘"
+   ],
+   "cue": "每一拍都有目的",
+   "mistake": "没有计划、乱打"
+  },
+  {
+   "id": "d56",
+   "cat": "fitness",
+   "name": "动态热身",
+   "mode": "单人",
+   "level": 1,
+   "duration": "10 分钟",
+   "sets": "1 轮",
+   "purpose": "激活肩、髋、踝，降低受伤风险。",
+   "steps": [
+    "慢跑/跳绳 3 分钟",
+    "肩绕环、弓步转体、侧弓步",
+    "踝激活、提踵"
+   ],
+   "cue": "先激活，再上场",
+   "mistake": "不热身直接打"
+  },
+  {
+   "id": "d57",
+   "cat": "fitness",
+   "name": "肩袖训练",
+   "mode": "单人",
+   "level": 1,
+   "duration": "8 分钟",
+   "sets": "3 组 × 15 次",
+   "purpose": "强化肩袖，预防肩痛。",
+   "steps": [
+    "弹力带外旋",
+    "弹力带内旋",
+    "俯身 Y/T 字"
+   ],
+   "cue": "小重量，慢控制",
+   "mistake": "重量太大、动作快"
+  },
+  {
+   "id": "d58",
+   "cat": "fitness",
+   "name": "下肢力量",
+   "mode": "单人",
+   "level": 1,
+   "duration": "10 分钟",
+   "sets": "3 组 × 12 次",
+   "purpose": "强化臀腿，支撑步伐和跳杀。",
+   "steps": [
+    "深蹲",
+    "弓步",
+    "臀桥"
+   ],
+   "cue": "膝盖对脚尖",
+   "mistake": "膝盖内扣"
+  },
+  {
+   "id": "d59",
+   "cat": "fitness",
+   "name": "核心训练",
+   "mode": "单人",
+   "level": 1,
+   "duration": "8 分钟",
+   "sets": "3 组 × 30 秒",
+   "purpose": "强化核心，稳定杀球和转身。",
+   "steps": [
+    "平板支撑",
+    "侧平板",
+    "死虫"
+   ],
+   "cue": "腰背平直，不塌腰",
+   "mistake": "塌腰、憋气"
+  },
+  {
+   "id": "d60",
+   "cat": "fitness",
+   "name": "拉伸放松",
+   "mode": "单人",
+   "level": 1,
+   "duration": "8 分钟",
+   "sets": "1 轮",
+   "purpose": "训练后放松肩、胸、髋、小腿。",
+   "steps": [
+    "肩前侧拉伸",
+    "髋屈肌拉伸",
+    "小腿拉伸"
+   ],
+   "cue": "慢拉，不弹震",
+   "mistake": "拉太猛、弹震"
+  }
+ ],
+ "tests": [
+  {
+   "id": "t1",
+   "name": "高远球 20 个",
+   "technique": "clear",
+   "target": {
+    "L1": "12 个到底线",
+    "L2": "15 个到底线",
+    "L3": "17 个到底线"
+   },
+   "how": "搭档发高远球，你打直线高远，统计落点在双打后场线内个数。"
+  },
+  {
+   "id": "t2",
+   "name": "正手发高远 20 个",
+   "technique": "serve",
+   "target": {
+    "L1": "12 个到位",
+    "L2": "15 个到位",
+    "L3": "17 个到位"
+   },
+   "how": "连续发 20 个，统计又高又远、落点到底线的个数。"
+  },
+  {
+   "id": "t3",
+   "name": "反手高远 15 个",
+   "technique": "backhand",
+   "target": {
+    "L1": "7 个到后场",
+    "L2": "10 个到后场",
+    "L3": "12 个到后场"
+   },
+   "how": "搭档喂反手后场，你打反手高远，统计到后场个数。"
+  },
+  {
+   "id": "t4",
+   "name": "原地杀球 20 个",
+   "technique": "smash",
+   "target": {
+    "L1": "8 个过网下压",
+    "L2": "12 个过网下压",
+    "L3": "14 个过网下压"
+   },
+   "how": "搭档喂中场高球，你原地杀直线，统计过网且下压个数。"
+  },
+  {
+   "id": "t5",
+   "name": "劈吊 15 个",
+   "technique": "drop",
+   "target": {
+    "L1": "7 个贴网",
+    "L2": "10 个贴网",
+    "L3": "12 个贴网"
+   },
+   "how": "搭档喂后场球，你劈吊直线，统计过网后落在前场发球线内个数。"
+  },
+  {
+   "id": "t6",
+   "name": "放网 20 个",
+   "technique": "net",
+   "target": {
+    "L1": "10 个贴网",
+    "L2": "14 个贴网",
+    "L3": "16 个贴网"
+   },
+   "how": "搭档喂网前球，你放网，统计过网高度低、落点贴网个数。"
+  },
+  {
+   "id": "t7",
+   "name": "挑球 20 个",
+   "technique": "net",
+   "target": {
+    "L1": "12 个到底线",
+    "L2": "15 个到底线",
+    "L3": "17 个到底线"
+   },
+   "how": "搭档喂网前低球，你挑球，统计落点到底线个数。"
+  },
+  {
+   "id": "t8",
+   "name": "六点步伐 3 组",
+   "technique": "footwork",
+   "target": {
+    "L1": "动作连贯，回动不拖步",
+    "L2": "3 组时间稳定",
+    "L3": "3 组时间逐组下降"
+   },
+   "how": "从中心出发，依次摸六个点，回中心；记录每组时间。"
+  },
+  {
+   "id": "t9",
+   "name": "平抽挡 30 秒",
+   "technique": "defense",
+   "target": {
+    "L1": "15 拍不失误",
+    "L2": "25 拍不失误",
+    "L3": "35 拍不失误"
+   },
+   "how": "两人中场平抽，计时 30 秒，统计连续不失误拍数。"
+  },
+  {
+   "id": "t10",
+   "name": "双打发球 20 个",
+   "technique": "serve",
+   "target": {
+    "L1": "12 个低平过网",
+    "L2": "15 个低平过网",
+    "L3": "17 个低平过网"
+   },
+   "how": "反手发小球，统计过网高度低、落点贴前发球线个数。"
+  },
+  {
+   "id": "t11",
+   "name": "11 分比赛 2 局",
+   "technique": "singles",
+   "target": {
+    "L1": "能打出 5 拍以上回合",
+    "L2": "失误率明显下降",
+    "L3": "能执行 2 个战术套路"
+   },
+   "how": "正式计分，记录每局得失分原因。"
+  }
+ ]
+}
