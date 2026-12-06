@@ -669,6 +669,7 @@
     const wk = weekKey(today);
     const weekFull = ALL_DAYS.filter(d => d.date >= wk && d.date <= today && isDone(d.date)).length;
     const weekMin = [...minDays].filter(d => d >= wk && d <= today).length;
+    const weekCourt = ALL_DAYS.filter(d => d.date >= wk && d.date <= today && d.type.startsWith('场地') && isDone(d.date)).length;
     const cells = days.map(d => {
       const dt = parseDate(d);
       const cls = isDone(d) ? 'full' : (minDays.has(d) ? 'min' : '');
@@ -679,7 +680,7 @@
       return `<div class="ifthen-row"><input data-if-cue="${i}" placeholder="如果……（例如：吃完晚饭）" value="${esc(v.cue||'')}"><input data-if-action="${i}" placeholder="那么……（例如：空挥 10 分钟）" value="${esc(v.action||'')}"></div>`;
     }).join('');
     const rv = reviews[wk] || {};
-    const msg = `本周羽毛球：场地 ${weekFull} 次，最低版本 ${weekMin} 次；当前连续接触 ${streak} 天。下周目标：______。`;
+    const msg = `本周羽毛球：完整完成 ${weekFull} 天（其中场地 ${weekCourt} 次），最低版本 ${weekMin} 次；当前连续接触 ${streak} 天。下周目标：______。`;
     $('#daily-habit').innerHTML = `
       <div class="stat-grid">
         <div class="stat-box"><b>${fullCount}</b><span>完整完成</span></div>
@@ -816,7 +817,7 @@
       </div>`;
     const saveBtn = $('#saveSleep');
     saveBtn.addEventListener('click', () => {
-      sleepLogs.push({
+      const entry = {
         id: Date.now(),
         date: $('#sleepDate').value,
         bed: $('#sleepBed').value,
@@ -826,7 +827,9 @@
         lastCaffeine: $('#sleepLastCaffeine').value,
         screens: Number($('#sleepScreens').value),
         notes: $('#sleepNotes').value.trim()
-      });
+      };
+      const idx = sleepLogs.findIndex(x => x.date === entry.date);
+      if (idx >= 0) sleepLogs[idx] = entry; else sleepLogs.push(entry);
       saveSleep(); renderRecovery(); toast('睡眠记录已保存');
     });
     $$('[data-recovery-check]').forEach(cb => {
