@@ -699,6 +699,13 @@
         <button class="btn ${minDays.has(today)||isDone(today)?'primary done':'primary'}" data-min="${today}">${minDays.has(today)||isDone(today)?'✓ 今天已接触':'我完成了最低版本'}</button>
       </div>
       <div class="card">
+        <h3>今天只有 30/60 分钟？</h3>
+        <div class="meal-card"><b>10 分钟（最低版本）</b>：空挥 3 分钟 + 步法 3 分钟 + 拉伸 4 分钟。</div>
+        <div class="meal-card"><b>30 分钟</b>：热身 5 + 技术空挥 10 + 步法 10 + 拉伸 5。</div>
+        <div class="meal-card"><b>60 分钟</b>：热身 8 + 技术 15 + 多球/对拉 25 + 实战 7 + 拉伸 5。</div>
+        <div class="meal-card"><b>90 分钟</b>：热身 10 + 技术 15 + 多球 35 + 实战 20 + 拉伸 10。</div>
+      </div>
+      <div class="card">
         <h3>If–Then 计划</h3>
         <p class="muted">提前决定，别临场挣扎。写 3 条你最常用的。</p>
         ${ifRows}
@@ -990,6 +997,8 @@
       badge.textContent = l || '未测';
       badge.classList.toggle('gray', !l);
       renderTestStats();
+      const radar = document.querySelector('.radar');
+      if (radar) radar.outerHTML = radarHTML();
     });
 
     window.addEventListener('online', () => { if (state.view === 'more') renderMore(); toast('已联网'); });
