@@ -1,11 +1,13 @@
-const CACHE = 'badminton-plan-v2';
+const CACHE = 'badminton-plan-v8';
 const ASSETS = [
   './',
   './index.html',
-  './styles.css?v=2',
-  './app.js?v=2',
+  './styles.css?v=8',
+  './app.js?v=8',
   './data/plan.json',
+  './data/content.json',
   './manifest.webmanifest',
+  './badminton-plan.ics',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
