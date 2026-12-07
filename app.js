@@ -779,6 +779,18 @@
         <div class="stat-box"><b>${sleepLogs.length}</b><span>累计记录</span></div>
       </div>
       <div class="card">
+        <h3>你的基线</h3>
+        <p class="muted">23:00 上床 / 7:30 起床（8.5 小时）；晚餐 18:00 食堂；咖啡 3–4 次/周，最后一口通常 15:00。</p>
+        <div class="meal-card"><b>先不改上床时间</b>：你的睡眠时长够，先改“22:00 计划加餐 + 22:30 关厨房”，别硬逼自己更早睡。</div>
+        <div class="meal-card"><b>咖啡</b>：先试 14:30 截止 2 周；如果睡眠质量 ≤3 或入睡 >20 分钟，再提前到 14:00。</div>
+      </div>
+      <div class="card">
+        <h3>23:00 饿了怎么办</h3>
+        <div class="meal-card"><b>先判断</b>：真饿、口渴、还是习惯？先喝水 200–300ml，等 10 分钟。</div>
+        <div class="meal-card"><b>计划加餐</b>：22:00 吃 150–200 kcal，蛋白+碳水：无糖酸奶+半根香蕉 / 牛奶+全麦面包 / 酸奶+坚果。</div>
+        <div class="meal-card"><b>关厨房</b>：22:30 刷牙，之后不再进食；避免 23:00 吃完立刻躺下。</div>
+      </div>
+      <div class="card">
         <h3>今晚 5 件事</h3>
         <div class="recovery-check">${checkHTML}</div>
         <p class="muted">不用全做；先挑 2 件，连续做 7 天。</p>
@@ -788,10 +800,10 @@
         <div class="log-form">
           <div class="field"><label>日期</label><input type="date" id="sleepDate" value="${today}"></div>
           <div class="field"><label>上床时间</label><input type="time" id="sleepBed" value="23:00"></div>
-          <div class="field"><label>起床时间</label><input type="time" id="sleepWake" value="07:00"></div>
+          <div class="field"><label>起床时间</label><input type="time" id="sleepWake" value="07:30"></div>
           <div class="field"><label>睡眠质量（1–5）</label><select id="sleepQuality"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></div>
           <div class="field"><label>咖啡/茶（杯）</label><input type="number" id="sleepCaffeine" value="1" min="0" max="10"></div>
-          <div class="field"><label>最后一杯咖啡时间</label><input type="time" id="sleepLastCaffeine" value="14:00"></div>
+          <div class="field"><label>最后一杯咖啡时间</label><input type="time" id="sleepLastCaffeine" value="15:00"></div>
           <div class="field"><label>睡前屏幕（分钟）</label><input type="number" id="sleepScreens" value="60" min="0" max="600"></div>
           <div class="field"><label>备注</label><textarea id="sleepNotes" placeholder="例如：夜醒 2 次；睡前刷手机 1 小时。"></textarea></div>
           <button class="btn primary block" id="saveSleep">保存睡眠记录</button>
