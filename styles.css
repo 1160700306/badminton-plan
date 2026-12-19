@@ -337,3 +337,30 @@ i.dot.done{background:var(--green)}
 .load-bar{width:70%;max-width:22px;background:linear-gradient(180deg,#22c55e,#16a34a);border-radius:5px 5px 2px 2px;min-height:2px}
 .load-col span{font-size:9px;color:var(--muted);white-space:nowrap}
 .load-col b{font-size:9px;color:#86efac;font-weight:600}
+
+/* 技术笔记 */
+.tech-card .tnote{font-size:10px;color:#fbbf24;font-weight:600}
+.note-box{background:#0f1520!important;border:1px solid #f59e0b44!important;margin:14px 0 0!important;padding:13px 13px 12px!important;border-radius:14px!important}
+.note-box h3{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:15px;margin:0 0 8px}
+.note-count{font-size:11px;color:var(--muted);font-weight:500}
+.note-list{display:grid;gap:8px;margin-bottom:8px}
+.note-item{background:#ffffff08;border:1px solid #ffffff0f;border-left:3px solid #f59e0b;border-radius:10px;padding:8px 10px}
+.note-item.fixed{border-left-color:#22c55e;opacity:.62}
+.note-item.fixed .note-text{text-decoration:line-through;text-decoration-color:#22c55e88}
+.note-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:10px;color:var(--muted);margin-bottom:4px}
+.note-tools{display:flex;gap:4px;flex:none}
+.note-mini{background:#ffffff0d;border:1px solid #ffffff14;color:#c7d2de;border-radius:999px;padding:2px 8px;font-size:10px;line-height:1.6}
+.note-mini.danger{color:#ffb4ab}
+.note-text{font-size:13px;color:#e3eaf2;line-height:1.55;white-space:pre-wrap;word-break:break-word}
+.note-input{width:100%;background:#0b1119;border:1px solid var(--border);border-radius:10px;padding:9px 11px;font-size:13px;color:var(--text);outline:none;resize:vertical;min-height:56px}
+.note-input:focus{border-color:#f59e0b99}
+.note-actions{display:flex;align-items:center;gap:10px;margin-top:8px}
+.note-actions .btn{flex:none;padding:8px 16px;font-size:13px}
+.note-digest{border-color:#f59e0b55!important;background:linear-gradient(180deg,#1a1710,#12161d)!important}
+.note-digest h3{font-size:15px;margin:0 0 8px}
+.note-today{border-color:#f59e0b55!important;background:linear-gradient(180deg,#1a1710,#12161d)!important}
+.note-today h3{font-size:15px;margin:0 0 8px}
+.digest-item{display:flex;flex-direction:column;gap:3px;width:100%;text-align:left;background:#ffffff07;border:1px solid #ffffff0d;border-radius:10px;padding:8px 10px;margin:5px 0;color:var(--text)}
+.digest-item:active{transform:scale(.995)}
+.digest-tech{font-size:11px;color:#fbbf24;font-weight:600}
+.digest-text{font-size:13px;color:#dfe7ef;line-height:1.5;white-space:pre-wrap;word-break:break-word}
