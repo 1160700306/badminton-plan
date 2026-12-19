@@ -9,6 +9,7 @@
   const REVIEW_KEY = 'badminton-review-v1';
   const SLEEP_KEY = 'badminton-sleep-v1';
   const RECOVERY_KEY = 'badminton-recovery-check-v1';
+  const NOTES_KEY = 'badminton-tech-notes-v1';
   const VERSION = 'v2.0 · 2026-12-07';
   const WEEKDAYS = ['周日','周一','周二','周三','周四','周五','周六'];
 
@@ -27,6 +28,7 @@
   let reviews = {};
   let sleepLogs = [];
   let recoveryChecks = {};
+  let techNotes = {};
   let deferredPrompt = null;
 
   const state = {
@@ -172,6 +174,7 @@
         <button class="btn ${minDays.has(day.date)||done?'primary done':'ghost'}" data-min="${day.date}">${minDays.has(day.date)||done?'✓ 今天已接触':'我完成了最低版本'}</button>
         <button class="btn ghost" data-view="daily">打开坚持系统</button>
       </div>
+      ${todayNotesHTML(day)}
       <div class="card">
         <h3>接下来 3 天</h3>
         <div class="next-list">${nextHTML}</div>
@@ -362,12 +365,17 @@
     try { sleepLogs = JSON.parse(localStorage.getItem(SLEEP_KEY) || '[]'); } catch { sleepLogs = []; }
     if (!Array.isArray(sleepLogs)) sleepLogs = [];
     try { recoveryChecks = JSON.parse(localStorage.getItem(RECOVERY_KEY) || '{}'); } catch { recoveryChecks = {}; }
+    try {
+      const n = JSON.parse(localStorage.getItem(NOTES_KEY) || '{}');
+      techNotes = (n && typeof n === 'object' && !Array.isArray(n)) ? n : {};
+    } catch { techNotes = {}; }
   }
   function saveMin(){ localStorage.setItem(MIN_KEY, JSON.stringify([...minDays])); }
   function saveIfThen(){ localStorage.setItem(IF_KEY, JSON.stringify(ifThen)); }
   function saveReviews(){ localStorage.setItem(REVIEW_KEY, JSON.stringify(reviews)); }
   function saveSleep(){ localStorage.setItem(SLEEP_KEY, JSON.stringify(sleepLogs)); }
   function saveRecovery(){ localStorage.setItem(RECOVERY_KEY, JSON.stringify(recoveryChecks)); }
+  function saveNotes(){ localStorage.setItem(NOTES_KEY, JSON.stringify(techNotes)); }
   function saveLogs(){ localStorage.setItem(LOG_KEY, JSON.stringify(logs)); }
   function saveTests(){ localStorage.setItem(TEST_KEY, JSON.stringify(tests)); }
   function techName(id){ const t = TECH_BY_ID.get(id); return t ? t.name : id; }
@@ -387,6 +395,113 @@
     if (state.learn === 'test') renderTests();
   }
 
+  const NOTE_MATCH = {
+    grip: ['握拍','内旋','发力','架拍','挥拍','引拍','鞭打','转体'],
+    clear: ['高远'],
+    smash: ['杀球','重杀','点杀','劈杀','突击'],
+    drop: ['吊球','轻吊','劈吊','滑板'],
+    net: ['网前','放网','挑球','搓球','勾球','扑球','封网','推球'],
+    backhand: ['反手'],
+    footwork: ['步法','步伐','启动','跨步','回动','并步','垫步','蹬转','米字'],
+    serve: ['发球','接发'],
+    defense: ['防守','平抽','接杀','挡网','抽挡'],
+    doubles: ['双打','轮转'],
+    singles: ['单打','拉吊','调动'],
+    fitness: ['体能','力量','核心','热身','拉伸','恢复','防伤','增肌']
+  };
+
+  function notesOf(id){
+    const a = techNotes[id];
+    return Array.isArray(a) ? a : [];
+  }
+  function openNotes(id){ return notesOf(id).filter(n => !n.fixed); }
+  function fmtNoteTime(ts){
+    const d = new Date(ts);
+    if (isNaN(d)) return '';
+    const now = new Date();
+    const same = d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth() && d.getDate() === now.getDate();
+    if (same) return `今天 ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+    return `${d.getFullYear()}.${d.getMonth()+1}.${d.getDate()}`;
+  }
+  function addTechNote(techId, text){
+    const clean = String(text || '').trim().slice(0, 500);
+    if (!clean) return false;
+    const list = notesOf(techId).slice();
+    list.unshift({ id: 'n' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), text: clean, ts: Date.now(), fixed: false });
+    techNotes[techId] = list;
+    saveNotes();
+    return true;
+  }
+  function toggleTechNote(techId, noteId){
+    const list = notesOf(techId);
+    const n = list.find(x => x.id === noteId);
+    if (!n) return;
+    n.fixed = !n.fixed;
+    techNotes[techId] = list;
+    saveNotes();
+  }
+  function delTechNote(techId, noteId){
+    techNotes[techId] = notesOf(techId).filter(x => x.id !== noteId);
+    saveNotes();
+  }
+  function techNotesHTML(t){
+    const list = notesOf(t.id);
+    const open = list.filter(n => !n.fixed).length;
+    const items = list.length ? list.map(n => `
+      <div class="note-item ${n.fixed ? 'fixed' : ''}">
+        <div class="note-meta">
+          <span>${esc(fmtNoteTime(n.ts))}${n.fixed ? ' · 已改正' : ' · 待改'}</span>
+          <span class="note-tools">
+            <button class="note-mini" data-note-fix="${t.id}@${esc(n.id)}">${n.fixed ? '改回待改' : '✓ 已改正'}</button>
+            <button class="note-mini danger" data-note-del="${t.id}@${esc(n.id)}">删除</button>
+          </span>
+        </div>
+        <div class="note-text">${esc(n.text)}</div>
+      </div>`).join('') : '<p class="muted" style="margin:2px 0 8px">还没有笔记。学到不对的地方就记一句，下次练之前先看一眼。</p>';
+    return `
+      <div class="card note-box">
+        <h3>📝 我的提醒 <span class="note-count">${open} 条待改 · 共 ${list.length} 条</span></h3>
+        <div class="note-list">${items}</div>
+        <textarea id="techNoteInput" class="note-input" rows="2" maxlength="500" placeholder="哪里不对？下次怎么提醒自己？例：引拍时拍头没沉到背后；击球点偏后"></textarea>
+        <div class="note-actions">
+          <button class="btn primary" data-note-add="${t.id}">记下来</button>
+          <span class="muted">只存在本机浏览器</span>
+        </div>
+      </div>`;
+  }
+  function notesDigestHTML(){
+    const open = [];
+    CONTENT.techniques.forEach(t => openNotes(t.id).forEach(n => open.push({ tech: t, note: n })));
+    if (!open.length) return '';
+    open.sort((a, b) => (b.note.ts || 0) - (a.note.ts || 0));
+    const shown = open.slice(0, 6);
+    return `<div class="card note-digest">
+      <h3>📝 待改提醒（${open.length}）</h3>
+      ${shown.map(x => `<button class="digest-item" data-tech="${esc(x.tech.id)}">
+        <span class="digest-tech">${esc(x.tech.icon)} ${esc(x.tech.name)}</span>
+        <span class="digest-text">${esc(x.note.text)}</span>
+      </button>`).join('')}
+      ${open.length > shown.length ? `<p class="muted">还有 ${open.length - shown.length} 条，点进对应技术查看。</p>` : ''}
+    </div>`;
+  }
+  function todayNotesHTML(day){
+    const task = String(day.task || '');
+    const hits = [];
+    CONTENT.techniques.forEach(t => {
+      const kws = NOTE_MATCH[t.id] || [];
+      if (!kws.some(k => task.includes(k))) return;
+      openNotes(t.id).forEach(n => hits.push({ tech: t, note: n }));
+    });
+    if (!hits.length) return '';
+    return `<div class="card note-today">
+      <h3>📝 今天练之前看一眼</h3>
+      ${hits.slice(0, 4).map(x => `<button class="digest-item" data-tech="${esc(x.tech.id)}">
+        <span class="digest-tech">${esc(x.tech.icon)} ${esc(x.tech.name)}</span>
+        <span class="digest-text">${esc(x.note.text)}</span>
+      </button>`).join('')}
+    </div>`;
+  }
+
   function renderTech(){
     if (state.techId && TECH_BY_ID.has(state.techId)) {
       const t = TECH_BY_ID.get(state.techId);
@@ -399,6 +514,7 @@
             <div><h2>${esc(t.name)}</h2><div class="sub">${esc(t.tagline)}</div></div>
           </div>
           <p class="muted" style="margin:12px 0 0">${esc(t.goal)}</p>
+          ${techNotesHTML(t)}
           <div class="section"><h4>关键要点</h4><ul>${t.keyPoints.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
           <div class="section"><h4>常见错误</h4><ul>${t.errors.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
           <div class="section"><h4>三个口令</h4>${t.cues.map(x=>`<span class="cue">${esc(x)}</span>`).join('')}</div>
@@ -410,14 +526,18 @@
         </div>`;
       return;
     }
-    const cards = CONTENT.techniques.map(t => `
+    const cards = CONTENT.techniques.map(t => {
+      const n = openNotes(t.id).length;
+      return `
       <button class="tech-card" data-tech="${t.id}">
         <span class="ticon">${esc(t.icon)}</span>
         <h3>${esc(t.name)}</h3>
         <p>${esc(t.tagline)}</p>
         <span class="tcount">${t.keyPoints.length} 要点 · ${(t.drills||[]).length} 练习 · ${(t.videos||[]).length} 视频</span>
-      </button>`).join('');
-    $('#learn-tech').innerHTML = `<div class="tech-grid">${cards}</div>`;
+        ${n ? `<span class="tnote">📝 ${n} 条待改</span>` : ''}
+      </button>`;
+    }).join('');
+    $('#learn-tech').innerHTML = `${notesDigestHTML()}<div class="tech-grid">${cards}</div>`;
   }
 
   function renderDrillChips(){
@@ -875,6 +995,12 @@
   }
 
   function bind(){
+    document.addEventListener('keydown', (e) => {
+      if (e.target && e.target.id === 'techNoteInput' && e.key === 'Enter' && (e.metaKey || e.ctrlKey)) {
+        const btn = $('[data-note-add]');
+        if (btn) btn.click();
+      }
+    });
     document.addEventListener('click', (e) => {
       if (e.target.closest('a')) return;
       const complete = e.target.closest('[data-complete]');
@@ -928,6 +1054,38 @@
       if (techBack) {
         state.techId = null;
         renderTech();
+        return;
+      }
+      const noteAdd = e.target.closest('[data-note-add]');
+      if (noteAdd) {
+        const id = noteAdd.dataset.noteAdd;
+        const ta = $('#techNoteInput');
+        const text = ta ? ta.value : '';
+        if (!String(text).trim()) {
+          toast('先写下要提醒自己的话');
+          if (ta) ta.focus();
+          return;
+        }
+        addTechNote(id, text);
+        renderTech();
+        toast('已记下');
+        const ta2 = $('#techNoteInput');
+        if (ta2) ta2.focus();
+        return;
+      }
+      const noteFix = e.target.closest('[data-note-fix]');
+      if (noteFix) {
+        const [techId, noteId] = String(noteFix.dataset.noteFix || '').split('@');
+        toggleTechNote(techId, noteId);
+        renderTech();
+        return;
+      }
+      const noteDel = e.target.closest('[data-note-del]');
+      if (noteDel) {
+        const [techId, noteId] = String(noteDel.dataset.noteDel || '').split('@');
+        delTechNote(techId, noteId);
+        renderTech();
+        toast('已删除');
         return;
       }
       const catBtn = e.target.closest('[data-drillcat]');
